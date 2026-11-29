@@ -1,7 +1,7 @@
 {
   "meta": {
     "league": "j2",
-    "generatedAtJst": "2026-11-29T15:45:25+09:00",
+    "generatedAtJst": "2026-11-29T15:50:07+09:00",
     "windowHours": 36,
     "candidateCount": 10,
     "skippedPreKickoff": 0,
@@ -74458,7 +74458,7 @@
     "2551897": {
       "code": "112809",
       "url": "https://www.jleague.jp/match/j2/2026/112809/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:16+09:00",
+      "fetchedAtJst": "2026-11-29T15:50:58+09:00",
       "goals": [
         {
           "minute": "94",
@@ -74958,7 +74958,7 @@
     "2551898": {
       "code": "112905",
       "url": "https://www.jleague.jp/match/j2/2026/112905/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:20+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:02+09:00",
       "goals": [
         {
           "minute": "31",
@@ -75401,7 +75401,7 @@
     "2551899": {
       "code": "112910",
       "url": "https://www.jleague.jp/match/j2/2026/112910/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:24+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:06+09:00",
       "goals": [
         {
           "minute": "68",
@@ -75425,6 +75425,44 @@
         }
       ],
       "subs": [
+        {
+          "minute": null,
+          "club": "ジュビロ磐田",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 7",
+              "name": "上原 力也",
+              "playerId": "1500485"
+            },
+            {
+              "variant": "out",
+              "position": "MF 14",
+              "name": "小原 基樹",
+              "playerId": "1635360"
+            }
+          ],
+          "idTeam": "139887"
+        },
+        {
+          "minute": null,
+          "club": "ジュビロ磐田",
+          "items": [
+            {
+              "variant": "in",
+              "position": "DF 26",
+              "name": "西久保 駿介",
+              "playerId": "1636240"
+            },
+            {
+              "variant": "out",
+              "position": "MF 8",
+              "name": "為田 大貴",
+              "playerId": "1000647"
+            }
+          ],
+          "idTeam": "139887"
+        },
         {
           "minute": "79",
           "club": "栃木シティ",
@@ -75816,7 +75854,7 @@
     "2551900": {
       "code": "112908",
       "url": "https://www.jleague.jp/match/j2/2026/112908/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:28+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:10+09:00",
       "goals": [],
       "cards": [
         {
@@ -75866,6 +75904,12 @@
               "position": "MF 48",
               "name": "植田 啓太",
               "playerId": "1622197"
+            },
+            {
+              "variant": "out",
+              "position": "MF 34",
+              "name": "竹中 元汰",
+              "playerId": "1650796"
             }
           ],
           "idTeam": "141251"
@@ -76280,8 +76324,17 @@
     "2551901": {
       "code": "112906",
       "url": "https://www.jleague.jp/match/j2/2026/112906/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:31+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:14+09:00",
       "goals": [
+        {
+          "minute": "82",
+          "club": "ベガルタ仙台",
+          "player": "相良 竜之介",
+          "position": "MF 14",
+          "scoreAfter": "3-0",
+          "idTeam": "137718",
+          "playerId": "1627554"
+        },
         {
           "minute": "33",
           "club": "ベガルタ仙台",
@@ -76290,15 +76343,6 @@
           "scoreAfter": "2-0",
           "idTeam": "137718",
           "playerId": "1630063"
-        },
-        {
-          "minute": "9",
-          "club": "ベガルタ仙台",
-          "player": "梅木 翼",
-          "position": "FW 18",
-          "scoreAfter": "1-0",
-          "idTeam": "137718",
-          "playerId": "1630142"
         }
       ],
       "cards": [
@@ -76341,6 +76385,63 @@
       ],
       "subs": [
         {
+          "minute": "85",
+          "club": "ベガルタ仙台",
+          "items": [
+            {
+              "variant": "in",
+              "position": "DF 42",
+              "name": "石井 隼太",
+              "playerId": "1643557"
+            },
+            {
+              "variant": "out",
+              "position": "MF 14",
+              "name": "相良 竜之介",
+              "playerId": "1627554"
+            }
+          ],
+          "idTeam": "137718"
+        },
+        {
+          "minute": "85",
+          "club": "ベガルタ仙台",
+          "items": [
+            {
+              "variant": "in",
+              "position": "GK 29",
+              "name": "松澤 香輝",
+              "playerId": "1201101"
+            },
+            {
+              "variant": "out",
+              "position": "GK 1",
+              "name": "堀田 大暉",
+              "playerId": "1607369"
+            }
+          ],
+          "idTeam": "137718"
+        },
+        {
+          "minute": "84",
+          "club": "モンテディオ山形",
+          "items": [
+            {
+              "variant": "in",
+              "position": "FW 11",
+              "name": "ディサロ 燦シルヴァーノ",
+              "playerId": "1624376"
+            },
+            {
+              "variant": "out",
+              "position": "FW 9",
+              "name": "高橋 潤哉",
+              "playerId": "1619675"
+            }
+          ],
+          "idTeam": "139892"
+        },
+        {
           "minute": "79",
           "club": "ベガルタ仙台",
           "items": [
@@ -76367,7 +76468,7 @@
               "variant": "in",
               "position": "DF 3",
               "name": "奥山 政幸",
-              "playerId": "1600204"
+              "playerId": null
             },
             {
               "variant": "out",
@@ -76495,7 +76596,7 @@
             },
             {
               "id": 1629411,
-              "name": "菅田",
+              "name": "菅田 真啓",
               "number": "5"
             },
             {
@@ -76545,12 +76646,6 @@
               "name": "松澤 香輝",
               "number": "29",
               "position": "GK"
-            },
-            {
-              "id": "1600204",
-              "name": "奥山 政幸",
-              "number": "3",
-              "position": "DF"
             },
             {
               "id": "1643557",
@@ -76718,7 +76813,7 @@
     "2551902": {
       "code": "112911",
       "url": "https://www.jleague.jp/match/j2/2026/112911/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:35+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:17+09:00",
       "goals": [
         {
           "minute": "74",
@@ -76769,6 +76864,12 @@
               "position": "FW 21",
               "name": "有働 夢叶",
               "playerId": "1643564"
+            },
+            {
+              "variant": "out",
+              "position": "DF 27",
+              "name": "松尾 勇佑",
+              "playerId": "1637925"
             }
           ],
           "idTeam": "137711"
@@ -77170,7 +77271,7 @@
     "2551903": {
       "code": "112909",
       "url": "https://www.jleague.jp/match/j2/2026/112909/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:39+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:21+09:00",
       "goals": [
         {
           "minute": "81",
@@ -77247,7 +77348,7 @@
       ],
       "cards": [
         {
-          "minute": "80",
+          "minute": "79",
           "type": "yellow",
           "player": "荒木 翔",
           "position": "MF 7",
@@ -77275,6 +77376,12 @@
               "position": "DF 22",
               "name": "小出 悠太",
               "playerId": "1607084"
+            },
+            {
+              "variant": "out",
+              "position": "DF 3",
+              "name": "野澤 陸",
+              "playerId": "1632206"
             }
           ],
           "idTeam": "139900"
@@ -77670,7 +77777,7 @@
     "2551904": {
       "code": "112907",
       "url": "https://www.jleague.jp/match/j2/2026/112907/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:43+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:25+09:00",
       "goals": [
         {
           "minute": "47",
@@ -77739,6 +77846,12 @@
               "position": "DF 16",
               "name": "伊藤 槙人",
               "playerId": "1500814"
+            },
+            {
+              "variant": "out",
+              "position": "DF 19",
+              "name": "杉田 隼",
+              "playerId": "1633003"
             }
           ],
           "idTeam": "137720"
@@ -78102,7 +78215,7 @@
     "2551905": {
       "code": "112912",
       "url": "https://www.jleague.jp/match/j2/2026/112912/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:47+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:29+09:00",
       "goals": [
         {
           "minute": "69",
@@ -78154,6 +78267,63 @@
       ],
       "subs": [
         {
+          "minute": null,
+          "club": "テゲバジャーロ宮崎",
+          "items": [
+            {
+              "variant": "in",
+              "position": "DF 15",
+              "name": "安部 崇士",
+              "playerId": "1629471"
+            },
+            {
+              "variant": "out",
+              "position": "DF 39",
+              "name": "下川 陽太",
+              "playerId": "1607572"
+            }
+          ],
+          "idTeam": "141254"
+        },
+        {
+          "minute": "87",
+          "club": "テゲバジャーロ宮崎",
+          "items": [
+            {
+              "variant": "in",
+              "position": "FW 42",
+              "name": "松本 ケン チザンガ",
+              "playerId": "1633289"
+            },
+            {
+              "variant": "out",
+              "position": "DF 24",
+              "name": "松本 雄真",
+              "playerId": null
+            }
+          ],
+          "idTeam": "141254"
+        },
+        {
+          "minute": "85",
+          "club": "サガン鳥栖",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 13",
+              "name": "城定 幹大",
+              "playerId": "1624330"
+            },
+            {
+              "variant": "out",
+              "position": "MF 7",
+              "name": "坂本 亘基",
+              "playerId": "1603086"
+            }
+          ],
+          "idTeam": "137712"
+        },
+        {
           "minute": "80",
           "club": "テゲバジャーロ宮崎",
           "items": [
@@ -78162,6 +78332,12 @@
               "position": "MF 10",
               "name": "井上 怜",
               "playerId": "1624327"
+            },
+            {
+              "variant": "out",
+              "position": "MF 99",
+              "name": "村越 凱光",
+              "playerId": "1629456"
             }
           ],
           "idTeam": "141254"
@@ -78477,6 +78653,12 @@
               "position": "GK"
             },
             {
+              "id": "1635316",
+              "name": "小川 大空",
+              "number": "33",
+              "position": "DF"
+            },
+            {
               "id": "1504495",
               "name": "阿部 海大",
               "number": "44",
@@ -78525,7 +78707,7 @@
     "2551906": {
       "code": "112913",
       "url": "https://www.jleague.jp/match/j2/2026/112913/livetxt/",
-      "fetchedAtJst": "2026-11-29T15:46:50+09:00",
+      "fetchedAtJst": "2026-11-29T15:51:32+09:00",
       "goals": [
         {
           "minute": "33",
