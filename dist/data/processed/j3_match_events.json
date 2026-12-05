@@ -1,7 +1,7 @@
 {
   "meta": {
     "league": "j3",
-    "generatedAtJst": "2026-12-05T15:40:06+09:00",
+    "generatedAtJst": "2026-12-05T15:45:06+09:00",
     "windowHours": 36,
     "candidateCount": 4,
     "skippedPreKickoff": 0,
@@ -79166,7 +79166,7 @@
     "2492583": {
       "code": "120516",
       "url": "https://www.jleague.jp/match/j3/2026/120516/livetxt/",
-      "fetchedAtJst": "2026-12-05T15:41:11+09:00",
+      "fetchedAtJst": "2026-12-05T15:46:09+09:00",
       "goals": [],
       "cards": [
         {
@@ -79567,7 +79567,7 @@
     "2492584": {
       "code": "120515",
       "url": "https://www.jleague.jp/match/j3/2026/120515/livetxt/",
-      "fetchedAtJst": "2026-12-05T15:41:20+09:00",
+      "fetchedAtJst": "2026-12-05T15:46:14+09:00",
       "goals": [
         {
           "minute": "48",
@@ -79591,6 +79591,25 @@
         }
       ],
       "subs": [
+        {
+          "minute": null,
+          "club": "松本山雅ＦＣ",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 11",
+              "name": "金子 翔太",
+              "playerId": "1300848"
+            },
+            {
+              "variant": "out",
+              "position": "FW 18",
+              "name": "佐藤 亮",
+              "playerId": "1604181"
+            }
+          ],
+          "idTeam": "139890"
+        },
         {
           "minute": "76",
           "club": "松本山雅ＦＣ",
@@ -79969,8 +79988,17 @@
     "2492588": {
       "code": "120517",
       "url": "https://www.jleague.jp/match/j3/2026/120517/livetxt/",
-      "fetchedAtJst": "2026-12-05T15:41:25+09:00",
+      "fetchedAtJst": "2026-12-05T15:46:19+09:00",
       "goals": [
+        {
+          "minute": "81",
+          "club": "栃木ＳＣ",
+          "player": "山口 太陽",
+          "position": "FW 25",
+          "scoreAfter": "0-2",
+          "idTeam": "139896",
+          "playerId": "1643393"
+        },
         {
           "minute": "65",
           "club": "栃木ＳＣ",
@@ -79984,17 +80012,23 @@
       "cards": [],
       "subs": [
         {
-          "minute": "80",
-          "club": "ギラヴァンツ北九州",
+          "minute": null,
+          "club": null,
           "items": [
             {
               "variant": "in",
               "position": "MF 7",
               "name": "平原 隆暉",
-              "playerId": "1636268"
+              "playerId": null
+            },
+            {
+              "variant": "out",
+              "position": "MF 66",
+              "name": "髙橋 大悟",
+              "playerId": null
             }
           ],
-          "idTeam": "139885"
+          "idTeam": null
         },
         {
           "minute": "80",
@@ -80374,7 +80408,7 @@
     "2492591": {
       "code": "120514",
       "url": "https://www.jleague.jp/match/j3/2026/120514/livetxt/",
-      "fetchedAtJst": "2026-12-05T15:41:30+09:00",
+      "fetchedAtJst": "2026-12-05T15:46:25+09:00",
       "goals": [
         {
           "minute": "73",
@@ -80406,6 +80440,15 @@
       ],
       "cards": [
         {
+          "minute": null,
+          "type": "yellow",
+          "player": "玉城 大志",
+          "position": "MF 4",
+          "club": "ザスパ群馬",
+          "idTeam": "139897",
+          "playerId": null
+        },
+        {
           "minute": "71",
           "type": "yellow",
           "player": "中山 陸",
@@ -80417,6 +80460,44 @@
       ],
       "subs": [
         {
+          "minute": "83",
+          "club": "ＳＣ相模原",
+          "items": [
+            {
+              "variant": "in",
+              "position": "FW 11",
+              "name": "武藤 雄樹",
+              "playerId": "800932"
+            },
+            {
+              "variant": "out",
+              "position": "FW 7",
+              "name": "棚橋 尭士",
+              "playerId": "1604180"
+            }
+          ],
+          "idTeam": "140510"
+        },
+        {
+          "minute": "83",
+          "club": "ＳＣ相模原",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 24",
+              "name": "杉本 蓮",
+              "playerId": "1650803"
+            },
+            {
+              "variant": "out",
+              "position": "FW 9",
+              "name": "佐々木 快",
+              "playerId": "1632240"
+            }
+          ],
+          "idTeam": "140510"
+        },
+        {
           "minute": "80",
           "club": "ザスパ群馬",
           "items": [
@@ -80424,6 +80505,12 @@
               "variant": "in",
               "position": "MF 39",
               "name": "佐藤 凜弥",
+              "playerId": null
+            },
+            {
+              "variant": "out",
+              "position": "MF 28",
+              "name": "野嶽 惇也",
               "playerId": null
             }
           ],
