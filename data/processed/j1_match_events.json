@@ -1,12 +1,18 @@
 {
   "meta": {
     "league": "j1",
-    "generatedAtJst": "2026-12-06T11:40:23+09:00",
+    "generatedAtJst": "2026-12-06T11:50:12+09:00",
     "windowHours": 36,
     "candidateCount": 5,
     "skippedPreKickoff": 0,
-    "fetchedCount": 5,
-    "failed": [],
+    "fetchedCount": 4,
+    "failed": [
+      {
+        "idEvent": "2492951",
+        "reason": "fetch_failed",
+        "url": "https://www.jleague.jp/match/j1/2026/120505/livetxt/"
+      }
+    ],
     "eventCount": 139
   },
   "events": {
@@ -64630,7 +64636,7 @@
     "2492952": {
       "code": "120502",
       "url": "https://www.jleague.jp/match/j1/2026/120502/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:40:46+09:00",
+      "fetchedAtJst": "2026-12-06T11:50:32+09:00",
       "goals": [
         {
           "minute": "95",
@@ -65128,7 +65134,7 @@
     "2492957": {
       "code": "120503",
       "url": "https://www.jleague.jp/match/j1/2026/120503/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:41:03+09:00",
+      "fetchedAtJst": "2026-12-06T11:50:42+09:00",
       "goals": [],
       "cards": [
         {
@@ -65523,7 +65529,7 @@
     "2492958": {
       "code": "120504",
       "url": "https://www.jleague.jp/match/j1/2026/120504/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:41:20+09:00",
+      "fetchedAtJst": "2026-12-06T11:51:03+09:00",
       "goals": [
         {
           "minute": "50",
@@ -66475,7 +66481,7 @@
     "2492959": {
       "code": "120506",
       "url": "https://www.jleague.jp/match/j1/2026/120506/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:41:44+09:00",
+      "fetchedAtJst": "2026-12-06T11:52:04+09:00",
       "goals": [
         {
           "minute": "95",
