@@ -1,18 +1,12 @@
 {
   "meta": {
     "league": "j2",
-    "generatedAtJst": "2026-12-06T14:40:13+09:00",
+    "generatedAtJst": "2026-12-06T14:50:10+09:00",
     "windowHours": 36,
     "candidateCount": 9,
     "skippedPreKickoff": 1,
-    "fetchedCount": 8,
-    "failed": [
-      {
-        "idEvent": "2551915",
-        "reason": "fetch_failed",
-        "url": "https://www.jleague.jp/match/j2/2026/120607/livetxt/"
-      }
-    ],
+    "fetchedCount": 9,
+    "failed": [],
     "eventCount": 175
   },
   "events": {
@@ -79268,7 +79262,7 @@
     "2551907": {
       "code": "120508",
       "url": "https://www.jleague.jp/match/j2/2026/120508/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:42:58+09:00",
+      "fetchedAtJst": "2026-12-06T14:50:56+09:00",
       "goals": [
         {
           "minute": "30",
@@ -79721,7 +79715,7 @@
     "2551908": {
       "code": "120513",
       "url": "https://www.jleague.jp/match/j2/2026/120513/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:43:24+09:00",
+      "fetchedAtJst": "2026-12-06T14:51:03+09:00",
       "goals": [
         {
           "minute": "81",
@@ -80201,7 +80195,7 @@
     "2551909": {
       "code": "120510",
       "url": "https://www.jleague.jp/match/j2/2026/120510/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:43:39+09:00",
+      "fetchedAtJst": "2026-12-06T14:51:12+09:00",
       "goals": [
         {
           "minute": "58",
@@ -80690,7 +80684,7 @@
     "2551910": {
       "code": "120511",
       "url": "https://www.jleague.jp/match/j2/2026/120511/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:44:05+09:00",
+      "fetchedAtJst": "2026-12-06T14:51:21+09:00",
       "goals": [
         {
           "minute": "58",
@@ -81170,7 +81164,7 @@
     "2551911": {
       "code": "120512",
       "url": "https://www.jleague.jp/match/j2/2026/120512/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:44:18+09:00",
+      "fetchedAtJst": "2026-12-06T14:51:28+09:00",
       "goals": [
         {
           "minute": "25",
@@ -81619,7 +81613,7 @@
     "2551912": {
       "code": "120509",
       "url": "https://www.jleague.jp/match/j2/2026/120509/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:44:35+09:00",
+      "fetchedAtJst": "2026-12-06T14:51:34+09:00",
       "goals": [
         {
           "minute": "54",
@@ -82078,7 +82072,7 @@
     "2551913": {
       "code": "120605",
       "url": "https://www.jleague.jp/match/j2/2026/120605/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:44:48+09:00",
+      "fetchedAtJst": "2026-12-06T14:51:38+09:00",
       "goals": [
         {
           "minute": "82",
@@ -82156,6 +82150,25 @@
         }
       ],
       "subs": [
+        {
+          "minute": "88",
+          "club": "いわきＦＣ",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 30",
+              "name": "木吹 翔太",
+              "playerId": "1641145"
+            },
+            {
+              "variant": "out",
+              "position": "MF 14",
+              "name": "山口 大輝",
+              "playerId": "1630057"
+            }
+          ],
+          "idTeam": "144685"
+        },
         {
           "minute": "83",
           "club": "モンテディオ山形",
@@ -82528,8 +82541,17 @@
     "2551914": {
       "code": "120606",
       "url": "https://www.jleague.jp/match/j2/2026/120606/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:45:15+09:00",
+      "fetchedAtJst": "2026-12-06T14:51:41+09:00",
       "goals": [
+        {
+          "minute": "43",
+          "club": "ベガルタ仙台",
+          "player": "岩渕 弘人",
+          "position": "MF 27",
+          "scoreAfter": "2-0",
+          "idTeam": "137718",
+          "playerId": "1630063"
+        },
         {
           "minute": "16",
           "club": "ベガルタ仙台",
@@ -82819,8 +82841,17 @@
     "2551915": {
       "code": "120607",
       "url": "https://www.jleague.jp/match/j2/2026/120607/livetxt/",
-      "fetchedAtJst": "2026-12-06T14:33:25+09:00",
+      "fetchedAtJst": "2026-12-06T14:51:45+09:00",
       "goals": [
+        {
+          "minute": "46",
+          "club": "ＲＢ大宮アルディージャ",
+          "player": "山本 桜大",
+          "position": "FW 18",
+          "scoreAfter": "2-1",
+          "idTeam": "139893",
+          "playerId": "1639186"
+        },
         {
           "minute": "28",
           "club": "カターレ富山",
