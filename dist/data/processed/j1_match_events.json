@@ -1,12 +1,18 @@
 {
   "meta": {
     "league": "j1",
-    "generatedAtJst": "2026-12-06T11:10:23+09:00",
+    "generatedAtJst": "2026-12-06T11:20:16+09:00",
     "windowHours": 36,
     "candidateCount": 5,
     "skippedPreKickoff": 0,
-    "fetchedCount": 5,
-    "failed": [],
+    "fetchedCount": 4,
+    "failed": [
+      {
+        "idEvent": "2492959",
+        "reason": "fetch_failed",
+        "url": "https://www.jleague.jp/match/j1/2026/120506/livetxt/"
+      }
+    ],
     "eventCount": 139
   },
   "events": {
@@ -64630,7 +64636,7 @@
     "2492952": {
       "code": "120502",
       "url": "https://www.jleague.jp/match/j1/2026/120502/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:12:22+09:00",
+      "fetchedAtJst": "2026-12-06T11:20:34+09:00",
       "goals": [
         {
           "minute": "95",
@@ -64639,7 +64645,7 @@
           "position": "FW 45",
           "scoreAfter": "3-2",
           "idTeam": "139886",
-          "playerId": null
+          "playerId": "1657561"
         },
         {
           "minute": "45",
@@ -64648,7 +64654,7 @@
           "position": "MF 67",
           "scoreAfter": "1-1",
           "idTeam": "139886",
-          "playerId": null
+          "playerId": "1630056"
         },
         {
           "minute": "93",
@@ -64657,7 +64663,7 @@
           "position": "DF 32",
           "scoreAfter": "2-2",
           "idTeam": "137707",
-          "playerId": null
+          "playerId": "1644451"
         },
         {
           "minute": "50",
@@ -64666,7 +64672,7 @@
           "position": "MF 8",
           "scoreAfter": "2-1",
           "idTeam": "139886",
-          "playerId": null
+          "playerId": "1622683"
         }
       ],
       "cards": [
@@ -64677,7 +64683,7 @@
           "position": "DF 2",
           "club": "ジェフユナイテッド千葉",
           "idTeam": "139886",
-          "playerId": null
+          "playerId": "1618151"
         },
         {
           "minute": "33",
@@ -64686,7 +64692,7 @@
           "position": "MF 6",
           "club": "鹿島アントラーズ",
           "idTeam": "137707",
-          "playerId": null
+          "playerId": "1400757"
         },
         {
           "minute": "23",
@@ -64695,7 +64701,7 @@
           "position": "DF 4",
           "club": "鹿島アントラーズ",
           "idTeam": "137707",
-          "playerId": null
+          "playerId": "1604671"
         }
       ],
       "subs": [
@@ -64707,13 +64713,13 @@
               "variant": "in",
               "position": "DF 32",
               "name": "松本 遥翔",
-              "playerId": null
+              "playerId": "1644451"
             },
             {
               "variant": "out",
               "position": "DF 23",
               "name": "津久井 佳祐",
-              "playerId": null
+              "playerId": "1640644"
             }
           ],
           "idTeam": "137707"
@@ -64726,13 +64732,13 @@
               "variant": "in",
               "position": "MF 42",
               "name": "イサカ ゼイン",
-              "playerId": null
+              "playerId": "1600012"
             },
             {
               "variant": "out",
               "position": "MF 8",
               "name": "津久井 匠海",
-              "playerId": null
+              "playerId": "1622683"
             }
           ],
           "idTeam": "139886"
@@ -64745,13 +64751,13 @@
               "variant": "in",
               "position": "FW 45",
               "name": "ホシャ",
-              "playerId": null
+              "playerId": "1657561"
             },
             {
               "variant": "out",
               "position": "FW 99",
               "name": "エリソン",
-              "playerId": null
+              "playerId": "1645985"
             }
           ],
           "idTeam": "139886"
@@ -64764,13 +64770,13 @@
               "variant": "in",
               "position": "MF 4",
               "name": "田口 泰士",
-              "playerId": null
+              "playerId": "900106"
             },
             {
               "variant": "out",
               "position": "MF 41",
               "name": "安井 拓也",
-              "playerId": null
+              "playerId": "1602931"
             }
           ],
           "idTeam": "139886"
@@ -64783,13 +64789,13 @@
               "variant": "in",
               "position": "MF 18",
               "name": "杉山 直宏",
-              "playerId": null
+              "playerId": "1632219"
             },
             {
               "variant": "out",
               "position": "FW 29",
               "name": "矢村 健",
-              "playerId": null
+              "playerId": "1619726"
             }
           ],
           "idTeam": "139886"
@@ -64802,13 +64808,13 @@
               "variant": "in",
               "position": "FW 20",
               "name": "石川 大地",
-              "playerId": null
+              "playerId": "1503723"
             },
             {
               "variant": "out",
               "position": "MF 37",
               "name": "姫野 誠",
-              "playerId": null
+              "playerId": "1653085"
             }
           ],
           "idTeam": "139886"
@@ -64821,13 +64827,13 @@
               "variant": "in",
               "position": "FW 18",
               "name": "ヤン マテウス",
-              "playerId": null
+              "playerId": "1639137"
             },
             {
               "variant": "out",
               "position": "MF 27",
               "name": "松村 優太",
-              "playerId": null
+              "playerId": "1629407"
             }
           ],
           "idTeam": "137707"
@@ -64840,13 +64846,13 @@
               "variant": "in",
               "position": "MF 24",
               "name": "林 晴己",
-              "playerId": null
+              "playerId": "1639689"
             },
             {
               "variant": "out",
               "position": "MF 8",
               "name": "マテウス ブエノ",
-              "playerId": null
+              "playerId": "1650728"
             }
           ],
           "idTeam": "137707"
@@ -64859,13 +64865,13 @@
               "variant": "in",
               "position": "FW 77",
               "name": "チャヴリッチ",
-              "playerId": null
+              "playerId": "1646090"
             },
             {
               "variant": "out",
               "position": "FW 17",
               "name": "エウベル",
-              "playerId": null
+              "playerId": "1632263"
             }
           ],
           "idTeam": "137707"
@@ -64878,13 +64884,13 @@
               "variant": "in",
               "position": "MF 10",
               "name": "柴崎 岳",
-              "playerId": null
+              "playerId": "1100202"
             },
             {
               "variant": "out",
               "position": "MF 6",
               "name": "三竿 健斗",
-              "playerId": null
+              "playerId": "1400757"
             }
           ],
           "idTeam": "137707"
@@ -64901,37 +64907,37 @@
           "players": [
             {
               "id": 1636859,
-              "name": "ホセスアレス",
+              "name": "ホセ スアレス",
               "number": "19"
             },
             {
               "id": 1630056,
-              "name": "日高",
+              "name": "日高 大",
               "number": "67"
             },
             {
               "id": 701094,
-              "name": "鈴木大",
+              "name": "鈴木 大輔",
               "number": "13"
             },
             {
               "id": 1618151,
-              "name": "ンドカ",
+              "name": "ンドカ ボニフェイス",
               "number": "2"
             },
             {
               "id": 1100302,
-              "name": "前",
+              "name": "前 貴之",
               "number": "15"
             },
             {
               "id": 1622683,
-              "name": "津久井",
+              "name": "津久井 匠海",
               "number": "8"
             },
             {
               "id": 1602931,
-              "name": "安井",
+              "name": "安井 拓也",
               "number": "41"
             },
             {
@@ -64941,7 +64947,7 @@
             },
             {
               "id": 1653085,
-              "name": "姫野",
+              "name": "姫野 誠",
               "number": "37"
             },
             {
@@ -64951,7 +64957,7 @@
             },
             {
               "id": 1619726,
-              "name": "矢村",
+              "name": "矢村 健",
               "number": "29"
             }
           ],
@@ -65018,27 +65024,27 @@
           "players": [
             {
               "id": 1632225,
-              "name": "早川",
+              "name": "早川 友基",
               "number": "1"
             },
             {
               "id": 1640644,
-              "name": "津久井",
+              "name": "津久井 佳祐",
               "number": "23"
             },
             {
               "id": 1300052,
-              "name": "植田",
+              "name": "植田 直通",
               "number": "55"
             },
             {
               "id": 1604671,
-              "name": "千田",
+              "name": "千田 海人",
               "number": "4"
             },
             {
               "id": 1500256,
-              "name": "小川",
+              "name": "小川 諒也",
               "number": "7"
             },
             {
@@ -65048,27 +65054,27 @@
             },
             {
               "id": 1650728,
-              "name": "マテウスブエノ",
+              "name": "マテウス ブエノ",
               "number": "8"
             },
             {
               "id": 1400757,
-              "name": "三竿",
+              "name": "三竿 健斗",
               "number": "6"
             },
             {
               "id": 1629407,
-              "name": "松村",
+              "name": "松村 優太",
               "number": "27"
             },
             {
               "id": 1400359,
-              "name": "鈴木",
+              "name": "鈴木 優磨",
               "number": "40"
             },
             {
               "id": 1600257,
-              "name": "レオセアラ",
+              "name": "レオ セアラ",
               "number": "9"
             }
           ],
@@ -65128,7 +65134,7 @@
     "2492957": {
       "code": "120503",
       "url": "https://www.jleague.jp/match/j1/2026/120503/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:12:32+09:00",
+      "fetchedAtJst": "2026-12-06T11:20:55+09:00",
       "goals": [],
       "cards": [
         {
@@ -65523,7 +65529,7 @@
     "2492958": {
       "code": "120504",
       "url": "https://www.jleague.jp/match/j1/2026/120504/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:12:39+09:00",
+      "fetchedAtJst": "2026-12-06T11:22:34+09:00",
       "goals": [
         {
           "minute": "50",
@@ -65532,7 +65538,7 @@
           "position": "FW 33",
           "scoreAfter": "1-0",
           "idTeam": "139901",
-          "playerId": "1501479"
+          "playerId": null
         }
       ],
       "cards": [
@@ -65543,7 +65549,7 @@
           "position": "FW 9",
           "club": "京都サンガF.C.",
           "idTeam": "139888",
-          "playerId": "1647904"
+          "playerId": null
         },
         {
           "minute": "84",
@@ -65552,7 +65558,7 @@
           "position": "DF 5",
           "club": "京都サンガF.C.",
           "idTeam": "139888",
-          "playerId": "1618764"
+          "playerId": null
         },
         {
           "minute": "77",
@@ -65561,7 +65567,7 @@
           "position": "MF 24",
           "club": "京都サンガF.C.",
           "idTeam": "139888",
-          "playerId": "1611265"
+          "playerId": null
         },
         {
           "minute": "58",
@@ -65570,7 +65576,7 @@
           "position": "MF 6",
           "club": "京都サンガF.C.",
           "idTeam": "139888",
-          "playerId": "1650730"
+          "playerId": null
         },
         {
           "minute": "36",
@@ -65579,7 +65585,7 @@
           "position": "MF 10",
           "club": "東京ヴェルディ",
           "idTeam": "139901",
-          "playerId": "1614206"
+          "playerId": null
         }
       ],
       "subs": [
@@ -65591,13 +65597,13 @@
               "variant": "in",
               "position": "MF 25",
               "name": "尹 星俊",
-              "playerId": "1649549"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "DF 5",
               "name": "アピアタウィア 久",
-              "playerId": "1618764"
+              "playerId": null
             }
           ],
           "idTeam": "139888"
@@ -65610,13 +65616,13 @@
               "variant": "in",
               "position": "MF 10",
               "name": "福岡 慎平",
-              "playerId": "1601787"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "MF 24",
               "name": "諸岡 裕人",
-              "playerId": "1611265"
+              "playerId": null
             }
           ],
           "idTeam": "139888"
@@ -65629,13 +65635,13 @@
               "variant": "in",
               "position": "DF 60",
               "name": "山中 亮輔",
-              "playerId": "1000187"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "MF 44",
               "name": "佐藤 響",
-              "playerId": "1633161"
+              "playerId": null
             }
           ],
           "idTeam": "139888"
@@ -65648,13 +65654,13 @@
               "variant": "in",
               "position": "MF 8",
               "name": "齋藤 功佑",
-              "playerId": "1600180"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "MF 16",
               "name": "平川 怜",
-              "playerId": "1601785"
+              "playerId": null
             }
           ],
           "idTeam": "139901"
@@ -65667,13 +65673,13 @@
               "variant": "in",
               "position": "FW 13",
               "name": "山田 剛綺",
-              "playerId": "1640430"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "FW 27",
               "name": "白井 亮丞",
-              "playerId": "1642054"
+              "playerId": null
             }
           ],
           "idTeam": "139901"
@@ -65686,13 +65692,13 @@
               "variant": "in",
               "position": "DF 15",
               "name": "鈴木 海音",
-              "playerId": "1622187"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "DF 22",
               "name": "内田 陽介",
-              "playerId": "1635351"
+              "playerId": null
             }
           ],
           "idTeam": "139901"
@@ -65705,13 +65711,13 @@
               "variant": "in",
               "position": "FW 9",
               "name": "染野 唯月",
-              "playerId": "1629408"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "FW 33",
               "name": "一美 和成",
-              "playerId": "1501479"
+              "playerId": null
             }
           ],
           "idTeam": "139901"
@@ -65724,13 +65730,13 @@
               "variant": "in",
               "position": "FW 93",
               "name": "長沢 駿",
-              "playerId": "700767"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "MF 48",
               "name": "中野 瑠馬",
-              "playerId": "1622198"
+              "playerId": null
             }
           ],
           "idTeam": "139888"
@@ -65743,13 +65749,13 @@
               "variant": "in",
               "position": "MF 7",
               "name": "奥川 雅也",
-              "playerId": "1400677"
+              "playerId": null
             },
             {
               "variant": "out",
               "position": "FW 23",
               "name": "加藤 拓己",
-              "playerId": "1632479"
+              "playerId": null
             }
           ],
           "idTeam": "139888"
@@ -65771,52 +65777,52 @@
             },
             {
               "id": 1635351,
-              "name": "内田 陽介",
+              "name": "内田",
               "number": "22"
             },
             {
               "id": 1632226,
-              "name": "林 尚輝",
+              "name": "林",
               "number": "4"
             },
             {
               "id": 1622199,
-              "name": "佐古 真礼",
+              "name": "佐古",
               "number": "29"
             },
             {
               "id": 1636235,
-              "name": "溝口 修平",
+              "name": "溝口",
               "number": "18"
             },
             {
               "id": 1635352,
-              "name": "熊取谷 一星",
+              "name": "熊取谷",
               "number": "25"
             },
             {
               "id": 1614206,
-              "name": "森田 晃樹",
+              "name": "森田",
               "number": "10"
             },
             {
               "id": 1601785,
-              "name": "平川 怜",
+              "name": "平川",
               "number": "16"
             },
             {
               "id": 1504484,
-              "name": "福田 湧矢",
+              "name": "福田",
               "number": "14"
             },
             {
               "id": 1642054,
-              "name": "白井 亮丞",
+              "name": "白井",
               "number": "27"
             },
             {
               "id": 1501479,
-              "name": "一美 和成",
+              "name": "一美",
               "number": "33"
             }
           ],
@@ -65894,52 +65900,52 @@
             },
             {
               "id": 1618764,
-              "name": "アピアタウィア 久",
+              "name": "アピアタウィア",
               "number": "5"
             },
             {
               "id": 1400353,
-              "name": "鈴木 義宜",
+              "name": "鈴木",
               "number": "50"
             },
             {
               "id": 1501895,
-              "name": "志知 孝明",
+              "name": "志知",
               "number": "62"
             },
             {
               "id": 1611265,
-              "name": "諸岡 裕人",
+              "name": "諸岡",
               "number": "24"
             },
             {
               "id": 1650730,
-              "name": "ジョアン ペドロ",
+              "name": "ジョアンペドロ",
               "number": "6"
             },
             {
               "id": 1633161,
-              "name": "佐藤 響",
+              "name": "佐藤",
               "number": "44"
             },
             {
               "id": 1622198,
-              "name": "中野 瑠馬",
+              "name": "中野",
               "number": "48"
             },
             {
               "id": 1634968,
-              "name": "新井 晴樹",
+              "name": "新井",
               "number": "77"
             },
             {
               "id": 1632479,
-              "name": "加藤 拓己",
+              "name": "加藤拓",
               "number": "23"
             },
             {
               "id": 1647904,
-              "name": "ラファエル エリアス",
+              "name": "Ｒエリアス",
               "number": "9"
             }
           ],
@@ -66005,7 +66011,7 @@
     "2492951": {
       "code": "120505",
       "url": "https://www.jleague.jp/match/j1/2026/120505/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:12:45+09:00",
+      "fetchedAtJst": "2026-12-06T11:22:58+09:00",
       "goals": [
         {
           "minute": "86",
