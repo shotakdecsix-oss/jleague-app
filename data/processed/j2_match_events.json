@@ -1,13 +1,19 @@
 {
   "meta": {
     "league": "j2",
-    "generatedAtJst": "2026-12-06T11:55:08+09:00",
+    "generatedAtJst": "2026-12-06T12:02:08+09:00",
     "windowHours": 36,
-    "candidateCount": 6,
+    "candidateCount": 8,
     "skippedPreKickoff": 1,
-    "fetchedCount": 6,
-    "failed": [],
-    "eventCount": 172
+    "fetchedCount": 7,
+    "failed": [
+      {
+        "idEvent": "2551908",
+        "reason": "fetch_failed",
+        "url": "https://www.jleague.jp/match/j2/2026/120513/livetxt/"
+      }
+    ],
+    "eventCount": 174
   },
   "events": {
     "2551727": {
@@ -79262,7 +79268,7 @@
     "2551907": {
       "code": "120508",
       "url": "https://www.jleague.jp/match/j2/2026/120508/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:56:38+09:00",
+      "fetchedAtJst": "2026-12-06T12:04:43+09:00",
       "goals": [
         {
           "minute": "30",
@@ -80195,7 +80201,7 @@
     "2551909": {
       "code": "120510",
       "url": "https://www.jleague.jp/match/j2/2026/120510/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:57:01+09:00",
+      "fetchedAtJst": "2026-12-06T12:05:19+09:00",
       "goals": [
         {
           "minute": "58",
@@ -80684,7 +80690,7 @@
     "2551910": {
       "code": "120511",
       "url": "https://www.jleague.jp/match/j2/2026/120511/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:57:12+09:00",
+      "fetchedAtJst": "2026-12-06T12:05:30+09:00",
       "goals": [
         {
           "minute": "58",
@@ -81164,7 +81170,7 @@
     "2551911": {
       "code": "120512",
       "url": "https://www.jleague.jp/match/j2/2026/120512/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:57:23+09:00",
+      "fetchedAtJst": "2026-12-06T12:05:42+09:00",
       "goals": [
         {
           "minute": "25",
@@ -81613,7 +81619,7 @@
     "2551912": {
       "code": "120509",
       "url": "https://www.jleague.jp/match/j2/2026/120509/livetxt/",
-      "fetchedAtJst": "2026-12-06T11:57:33+09:00",
+      "fetchedAtJst": "2026-12-06T12:05:53+09:00",
       "goals": [
         {
           "minute": "54",
@@ -82310,6 +82316,261 @@
           ]
         }
       }
+    },
+    "2551914": {
+      "code": "120606",
+      "url": "https://www.jleague.jp/match/j2/2026/120606/livetxt/",
+      "fetchedAtJst": "2026-12-06T12:06:00+09:00",
+      "goals": [],
+      "cards": [],
+      "subs": [],
+      "highlightVideoId": null,
+      "daznVideoId": null,
+      "daznSearchAttempts": 0,
+      "daznLastSearchedAtJst": null,
+      "lineups": {
+        "home": {
+          "idTeam": "137718",
+          "formation": "3-4-2-1",
+          "players": [
+            {
+              "id": 1630159,
+              "name": "髙橋 一平",
+              "number": "41"
+            },
+            {
+              "id": 1638867,
+              "name": "髙田 椋汰",
+              "number": "22"
+            },
+            {
+              "id": 1629411,
+              "name": "菅田",
+              "number": "5"
+            },
+            {
+              "id": 1640472,
+              "name": "井上 詩音",
+              "number": "44"
+            },
+            {
+              "id": 1635488,
+              "name": "五十嵐 聖己",
+              "number": "2"
+            },
+            {
+              "id": 1629404,
+              "name": "武田 英寿",
+              "number": "8"
+            },
+            {
+              "id": 1629439,
+              "name": "鎌田 大夢",
+              "number": "10"
+            },
+            {
+              "id": 1627554,
+              "name": "相良 竜之介",
+              "number": "14"
+            },
+            {
+              "id": 1630063,
+              "name": "岩渕 弘人",
+              "number": "27"
+            },
+            {
+              "id": 1635390,
+              "name": "浅倉 廉",
+              "number": "80"
+            },
+            {
+              "id": 1633277,
+              "name": "荒木 駿太",
+              "number": "47"
+            }
+          ],
+          "bench": [
+            {
+              "id": "1201101",
+              "name": "松澤 香輝",
+              "number": "29",
+              "position": "GK"
+            },
+            {
+              "id": "1600204",
+              "name": "奥山 政幸",
+              "number": "3",
+              "position": "DF"
+            },
+            {
+              "id": "1643557",
+              "name": "石井 隼太",
+              "number": "42",
+              "position": "DF"
+            },
+            {
+              "id": "1600138",
+              "name": "韓 浩康",
+              "number": "55",
+              "position": "DF"
+            },
+            {
+              "id": "1650539",
+              "name": "南 創太",
+              "number": "15",
+              "position": "MF"
+            },
+            {
+              "id": "1618666",
+              "name": "工藤 蒼生",
+              "number": "17",
+              "position": "MF"
+            },
+            {
+              "id": "1627746",
+              "name": "有田 恵人",
+              "number": "23",
+              "position": "MF"
+            },
+            {
+              "id": "1645028",
+              "name": "杉山 耀建",
+              "number": "37",
+              "position": "MF"
+            },
+            {
+              "id": "1651456",
+              "name": "中田 有祐",
+              "number": "20",
+              "position": "FW"
+            }
+          ]
+        },
+        "away": {
+          "idTeam": "137715",
+          "formation": "4-4-2",
+          "players": [
+            {
+              "id": 1610980,
+              "name": "真田 幸太",
+              "number": "31"
+            },
+            {
+              "id": 1100300,
+              "name": "鈴木 雄斗",
+              "number": "37"
+            },
+            {
+              "id": 1602932,
+              "name": "堂鼻 起暉",
+              "number": "15"
+            },
+            {
+              "id": 1624305,
+              "name": "袴田 裕太郎",
+              "number": "3"
+            },
+            {
+              "id": 1636236,
+              "name": "松村 晟怜",
+              "number": "2"
+            },
+            {
+              "id": 1633193,
+              "name": "加瀬 直輝",
+              "number": "86"
+            },
+            {
+              "id": 1640612,
+              "name": "深澤 佑太",
+              "number": "26"
+            },
+            {
+              "id": 1604080,
+              "name": "武田 将平",
+              "number": "6"
+            },
+            {
+              "id": 1601789,
+              "name": "上月 壮一郎",
+              "number": "38"
+            },
+            {
+              "id": 1600514,
+              "name": "山田 寛人",
+              "number": "34"
+            },
+            {
+              "id": 1630209,
+              "name": "西野 太陽",
+              "number": "19"
+            }
+          ],
+          "bench": [
+            {
+              "id": "1400117",
+              "name": "永井 建成",
+              "number": "21",
+              "position": "GK"
+            },
+            {
+              "id": "800131",
+              "name": "大野 和成",
+              "number": "8",
+              "position": "DF"
+            },
+            {
+              "id": "1656840",
+              "name": "松村 秀明",
+              "number": "36",
+              "position": "DF"
+            },
+            {
+              "id": "1618074",
+              "name": "池田 昌生",
+              "number": "18",
+              "position": "MF"
+            },
+            {
+              "id": "1650536",
+              "name": "石橋 瀬凪",
+              "number": "20",
+              "position": "MF"
+            },
+            {
+              "id": "900449",
+              "name": "奥埜 博亮",
+              "number": "25",
+              "position": "MF"
+            },
+            {
+              "id": "1644663",
+              "name": "山口 豪太",
+              "number": "30",
+              "position": "MF"
+            },
+            {
+              "id": "1641624",
+              "name": "渡邊 啓吾",
+              "number": "29",
+              "position": "FW"
+            }
+          ]
+        }
+      }
+    },
+    "2551915": {
+      "code": "120607",
+      "url": "https://www.jleague.jp/match/j2/2026/120607/livetxt/",
+      "fetchedAtJst": "2026-12-06T12:06:39+09:00",
+      "goals": [],
+      "cards": [],
+      "subs": [],
+      "highlightVideoId": null,
+      "daznVideoId": null,
+      "daznSearchAttempts": 0,
+      "daznLastSearchedAtJst": null,
+      "lineups": null
     }
   }
 }
