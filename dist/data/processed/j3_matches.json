@@ -3,7 +3,7 @@
     "league": "j3",
     "idLeague": "4967",
     "season": "2026-2027",
-    "generatedAtJst": "2026-12-06T10:50:58+09:00",
+    "generatedAtJst": "2026-12-07T07:52:14+09:00",
     "totalRounds": 38,
     "okRounds": [
       21,
@@ -4716,19 +4716,19 @@
       "kickoffDate": "2026-12-06",
       "kickoffTime": "13:00:00",
       "kickoffTbd": false,
-      "status": "NS",
-      "finished": false,
+      "status": "FT",
+      "finished": true,
       "home": {
         "idTeam": "141252",
         "ja": "AC長野パルセイロ",
         "short": "長野",
-        "score": null
+        "score": 0
       },
       "away": {
         "idTeam": "139902",
         "ja": "ツエーゲン金沢",
         "short": "金沢",
-        "score": null
+        "score": 2
       },
       "idVenue": "21039"
     },
@@ -4739,7 +4739,7 @@
       "kickoffDate": "2026-12-06",
       "kickoffTime": "14:00:00",
       "kickoffTbd": false,
-      "status": "NS",
+      "status": "ABD",
       "finished": false,
       "home": {
         "idTeam": "139894",
@@ -4756,36 +4756,13 @@
       "idVenue": "17225"
     },
     {
-      "idEvent": "2492586",
-      "round": 21,
-      "kickoffJst": "2026-12-06T14:00:00+09:00",
-      "kickoffDate": "2026-12-06",
-      "kickoffTime": "14:00:00",
-      "kickoffTbd": false,
-      "status": "NS",
-      "finished": false,
-      "home": {
-        "idTeam": "141250",
-        "ja": "カマタマーレ讃岐",
-        "short": "讃岐",
-        "score": null
-      },
-      "away": {
-        "idTeam": "141246",
-        "ja": "福島ユナイテッドFC",
-        "short": "福島",
-        "score": null
-      },
-      "idVenue": "17797"
-    },
-    {
       "idEvent": "2492587",
       "round": 21,
       "kickoffJst": "2026-12-06T14:00:00+09:00",
       "kickoffDate": "2026-12-06",
       "kickoffTime": "14:00:00",
       "kickoffTbd": false,
-      "status": "NS",
+      "status": "PST",
       "finished": false,
       "home": {
         "idTeam": "139883",
@@ -4808,19 +4785,19 @@
       "kickoffDate": "2026-12-06",
       "kickoffTime": "14:00:00",
       "kickoffTbd": false,
-      "status": "NS",
-      "finished": false,
+      "status": "FT",
+      "finished": true,
       "home": {
         "idTeam": "141247",
         "ja": "ガイナーレ鳥取",
         "short": "鳥取",
-        "score": null
+        "score": 1
       },
       "away": {
         "idTeam": "139903",
         "ja": "鹿児島ユナイテッドFC",
         "short": "鹿児島",
-        "score": null
+        "score": 0
       },
       "idVenue": "21038"
     },
@@ -4831,21 +4808,44 @@
       "kickoffDate": "2026-12-06",
       "kickoffTime": "14:00:00",
       "kickoffTbd": false,
-      "status": "NS",
-      "finished": false,
+      "status": "FT",
+      "finished": true,
       "home": {
         "idTeam": "147069",
         "ja": "奈良クラブ",
         "short": "奈良",
-        "score": null
+        "score": 2
       },
       "away": {
         "idTeam": "147070",
         "ja": "FC大阪",
         "short": "FC大阪",
-        "score": null
+        "score": 2
       },
       "idVenue": "34159"
+    },
+    {
+      "idEvent": "2492586",
+      "round": 21,
+      "kickoffJst": "2026-12-06T14:50:00+09:00",
+      "kickoffDate": "2026-12-06",
+      "kickoffTime": "14:50:00",
+      "kickoffTbd": false,
+      "status": "ABD",
+      "finished": false,
+      "home": {
+        "idTeam": "141250",
+        "ja": "カマタマーレ讃岐",
+        "short": "讃岐",
+        "score": null
+      },
+      "away": {
+        "idTeam": "141246",
+        "ja": "福島ユナイテッドFC",
+        "short": "福島",
+        "score": null
+      },
+      "idVenue": "17797"
     },
     {
       "idEvent": "2492596",

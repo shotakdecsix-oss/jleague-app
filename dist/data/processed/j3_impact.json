@@ -1,22 +1,22 @@
 {
   "meta": {
     "league": "j3",
-    "generatedAtJst": "2026-12-06T10:51:13+09:00",
+    "generatedAtJst": "2026-12-07T07:52:31+09:00",
     "trials": 10000,
-    "windowStartJst": "2026-12-06T13:00:00+09:00",
-    "windowEndJst": "2026-12-09T13:00:00+09:00",
+    "windowStartJst": "2026-12-06T14:00:00+09:00",
+    "windowEndJst": "2026-12-09T14:00:00+09:00",
     "note": "確率差は0.5ポイント刻みの目安。層別により1条件あたり約3000試行のため誤差±1ポイント程度。"
   },
   "baseline": {
     "141246": {
       "champion": 0.0,
       "autoPromotion": 0.0,
-      "playoff": 0.025
+      "playoff": 0.028
     },
     "139896": {
       "champion": 0.0,
-      "autoPromotion": 0.0,
-      "playoff": 0.07
+      "autoPromotion": 0.001,
+      "playoff": 0.074
     },
     "139897": {
       "champion": 0.0,
@@ -24,9 +24,9 @@
       "playoff": 0.0
     },
     "140510": {
-      "champion": 0.605,
-      "autoPromotion": 0.833,
-      "playoff": 0.164
+      "champion": 0.642,
+      "autoPromotion": 0.852,
+      "playoff": 0.144
     },
     "139890": {
       "champion": 0.0,
@@ -34,19 +34,19 @@
       "playoff": 0.0
     },
     "141252": {
-      "champion": 0.001,
-      "autoPromotion": 0.004,
-      "playoff": 0.196
+      "champion": 0.0,
+      "autoPromotion": 0.002,
+      "playoff": 0.095
     },
     "139902": {
-      "champion": 0.001,
-      "autoPromotion": 0.008,
-      "playoff": 0.237
+      "champion": 0.004,
+      "autoPromotion": 0.024,
+      "playoff": 0.409
     },
     "139904": {
-      "champion": 0.044,
-      "autoPromotion": 0.157,
-      "playoff": 0.692
+      "champion": 0.048,
+      "autoPromotion": 0.192,
+      "playoff": 0.662
     },
     "150625": {
       "champion": 0.0,
@@ -54,14 +54,14 @@
       "playoff": 0.0
     },
     "147070": {
-      "champion": 0.221,
-      "autoPromotion": 0.549,
-      "playoff": 0.425
+      "champion": 0.195,
+      "autoPromotion": 0.534,
+      "playoff": 0.438
     },
     "147069": {
-      "champion": 0.009,
-      "autoPromotion": 0.046,
-      "playoff": 0.513
+      "champion": 0.008,
+      "autoPromotion": 0.043,
+      "playoff": 0.498
     },
     "141247": {
       "champion": 0.0,
@@ -76,7 +76,7 @@
     "139885": {
       "champion": 0.0,
       "autoPromotion": 0.0,
-      "playoff": 0.0
+      "playoff": 0.001
     },
     "150223": {
       "champion": 0.0,
@@ -84,81 +84,81 @@
       "playoff": 0.0
     },
     "139903": {
-      "champion": 0.064,
-      "autoPromotion": 0.209,
-      "playoff": 0.656
+      "champion": 0.036,
+      "autoPromotion": 0.131,
+      "playoff": 0.632
     },
     "139895": {
-      "champion": 0.0,
+      "champion": 0.001,
       "autoPromotion": 0.004,
-      "playoff": 0.169
+      "playoff": 0.176
     },
     "141253": {
       "champion": 0.0,
-      "autoPromotion": 0.001,
-      "playoff": 0.11
+      "autoPromotion": 0.002,
+      "playoff": 0.116
     },
     "139894": {
-      "champion": 0.055,
-      "autoPromotion": 0.187,
-      "playoff": 0.675
+      "champion": 0.065,
+      "autoPromotion": 0.213,
+      "playoff": 0.657
     },
     "139883": {
       "champion": 0.0,
-      "autoPromotion": 0.001,
-      "playoff": 0.068
+      "autoPromotion": 0.002,
+      "playoff": 0.07
     }
   },
   "matches": [
     {
-      "idEvent": "2492590",
-      "kickoffJst": "2026-12-06T13:00:00+09:00",
+      "idEvent": "2492585",
+      "kickoffJst": "2026-12-06T14:00:00+09:00",
       "home": {
-        "idTeam": "141252",
-        "short": "長野"
+        "idTeam": "139894",
+        "short": "山口"
       },
       "away": {
-        "idTeam": "139902",
-        "short": "金沢"
+        "idTeam": "141253",
+        "short": "熊本"
       },
       "trialCounts": {
-        "H": 4495,
-        "D": 2424,
-        "A": 3081
+        "H": 4725,
+        "D": 3020,
+        "A": 2255
       },
       "conditional": {
         "141246": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
+            "autoPromotion": 0.001,
             "playoff": 0.026
           },
           "D": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.026
+            "playoff": 0.031
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.025
+            "autoPromotion": 0.0,
+            "playoff": 0.027
           }
         },
         "139896": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.069
+            "autoPromotion": 0.001,
+            "playoff": 0.075
           },
           "D": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.072
+            "playoff": 0.069
           },
           "A": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.07
+            "playoff": 0.079
           }
         },
         "139897": {
@@ -180,19 +180,19 @@
         },
         "140510": {
           "H": {
-            "champion": 0.616,
-            "autoPromotion": 0.836,
-            "playoff": 0.159
+            "champion": 0.63,
+            "autoPromotion": 0.84,
+            "playoff": 0.157
           },
           "D": {
-            "champion": 0.604,
-            "autoPromotion": 0.831,
-            "playoff": 0.166
+            "champion": 0.649,
+            "autoPromotion": 0.856,
+            "playoff": 0.139
           },
           "A": {
-            "champion": 0.59,
-            "autoPromotion": 0.828,
-            "playoff": 0.17
+            "champion": 0.661,
+            "autoPromotion": 0.872,
+            "playoff": 0.123
           }
         },
         "139890": {
@@ -214,53 +214,53 @@
         },
         "141252": {
           "H": {
-            "champion": 0.001,
-            "autoPromotion": 0.008,
-            "playoff": 0.261
+            "champion": 0.0,
+            "autoPromotion": 0.002,
+            "playoff": 0.1
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.173
+            "autoPromotion": 0.001,
+            "playoff": 0.095
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.119
+            "autoPromotion": 0.002,
+            "playoff": 0.086
           }
         },
         "139902": {
           "H": {
-            "champion": 0.001,
-            "autoPromotion": 0.003,
-            "playoff": 0.173
+            "champion": 0.003,
+            "autoPromotion": 0.022,
+            "playoff": 0.412
           },
           "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.008,
-            "playoff": 0.224
+            "champion": 0.004,
+            "autoPromotion": 0.026,
+            "playoff": 0.409
           },
           "A": {
-            "champion": 0.003,
-            "autoPromotion": 0.016,
-            "playoff": 0.34
+            "champion": 0.005,
+            "autoPromotion": 0.026,
+            "playoff": 0.402
           }
         },
         "139904": {
           "H": {
-            "champion": 0.043,
-            "autoPromotion": 0.159,
-            "playoff": 0.689
+            "champion": 0.046,
+            "autoPromotion": 0.176,
+            "playoff": 0.666
           },
           "D": {
-            "champion": 0.04,
-            "autoPromotion": 0.148,
-            "playoff": 0.714
+            "champion": 0.053,
+            "autoPromotion": 0.206,
+            "playoff": 0.67
           },
           "A": {
             "champion": 0.048,
-            "autoPromotion": 0.16,
-            "playoff": 0.678
+            "autoPromotion": 0.209,
+            "playoff": 0.643
           }
         },
         "150625": {
@@ -272,7 +272,7 @@
           "D": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.001
+            "playoff": 0.0
           },
           "A": {
             "champion": 0.0,
@@ -282,36 +282,36 @@
         },
         "147070": {
           "H": {
-            "champion": 0.216,
-            "autoPromotion": 0.546,
-            "playoff": 0.428
+            "champion": 0.188,
+            "autoPromotion": 0.514,
+            "playoff": 0.458
           },
           "D": {
-            "champion": 0.216,
-            "autoPromotion": 0.561,
-            "playoff": 0.413
+            "champion": 0.199,
+            "autoPromotion": 0.547,
+            "playoff": 0.425
           },
           "A": {
-            "champion": 0.232,
-            "autoPromotion": 0.544,
-            "playoff": 0.43
+            "champion": 0.206,
+            "autoPromotion": 0.557,
+            "playoff": 0.413
           }
         },
         "147069": {
           "H": {
-            "champion": 0.01,
-            "autoPromotion": 0.045,
-            "playoff": 0.509
+            "champion": 0.008,
+            "autoPromotion": 0.044,
+            "playoff": 0.498
           },
           "D": {
-            "champion": 0.007,
-            "autoPromotion": 0.046,
-            "playoff": 0.533
+            "champion": 0.008,
+            "autoPromotion": 0.038,
+            "playoff": 0.503
           },
           "A": {
-            "champion": 0.009,
-            "autoPromotion": 0.046,
-            "playoff": 0.503
+            "champion": 0.01,
+            "autoPromotion": 0.048,
+            "playoff": 0.489
           }
         },
         "141247": {
@@ -384,140 +384,140 @@
         },
         "139903": {
           "H": {
-            "champion": 0.059,
-            "autoPromotion": 0.203,
-            "playoff": 0.657
+            "champion": 0.035,
+            "autoPromotion": 0.12,
+            "playoff": 0.642
           },
           "D": {
-            "champion": 0.067,
-            "autoPromotion": 0.216,
-            "playoff": 0.657
+            "champion": 0.038,
+            "autoPromotion": 0.141,
+            "playoff": 0.626
           },
           "A": {
-            "champion": 0.067,
-            "autoPromotion": 0.212,
-            "playoff": 0.654
+            "champion": 0.035,
+            "autoPromotion": 0.141,
+            "playoff": 0.618
           }
         },
         "139895": {
           "H": {
-            "champion": 0.0,
+            "champion": 0.001,
             "autoPromotion": 0.003,
-            "playoff": 0.174
+            "playoff": 0.177
           },
           "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.166
+            "champion": 0.001,
+            "autoPromotion": 0.005,
+            "playoff": 0.171
           },
           "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.005,
-            "playoff": 0.164
+            "champion": 0.001,
+            "autoPromotion": 0.006,
+            "playoff": 0.183
           }
         },
         "141253": {
           "H": {
             "champion": 0.0,
             "autoPromotion": 0.001,
-            "playoff": 0.11
+            "playoff": 0.079
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.114
+            "autoPromotion": 0.002,
+            "playoff": 0.118
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.003,
-            "playoff": 0.106
+            "autoPromotion": 0.004,
+            "playoff": 0.189
           }
         },
         "139894": {
           "H": {
-            "champion": 0.052,
-            "autoPromotion": 0.194,
-            "playoff": 0.675
+            "champion": 0.09,
+            "autoPromotion": 0.274,
+            "playoff": 0.643
           },
           "D": {
-            "champion": 0.065,
-            "autoPromotion": 0.182,
-            "playoff": 0.671
+            "champion": 0.049,
+            "autoPromotion": 0.176,
+            "playoff": 0.667
           },
           "A": {
-            "champion": 0.05,
-            "autoPromotion": 0.182,
-            "playoff": 0.678
+            "champion": 0.034,
+            "autoPromotion": 0.132,
+            "playoff": 0.675
           }
         },
         "139883": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.071
+            "autoPromotion": 0.002,
+            "playoff": 0.066
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.068
+            "autoPromotion": 0.001,
+            "playoff": 0.076
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.064
+            "autoPromotion": 0.003,
+            "playoff": 0.069
           }
         }
       }
     },
     {
-      "idEvent": "2492585",
+      "idEvent": "2492587",
       "kickoffJst": "2026-12-06T14:00:00+09:00",
       "home": {
-        "idTeam": "139894",
-        "short": "山口"
+        "idTeam": "139883",
+        "short": "愛媛"
       },
       "away": {
-        "idTeam": "141253",
-        "short": "熊本"
+        "idTeam": "139895",
+        "short": "琉球"
       },
       "trialCounts": {
-        "H": 4723,
-        "D": 3031,
-        "A": 2246
+        "H": 4503,
+        "D": 2177,
+        "A": 3320
       },
       "conditional": {
         "141246": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.026
+            "autoPromotion": 0.0,
+            "playoff": 0.03
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
+            "autoPromotion": 0.001,
             "playoff": 0.024
           },
           "A": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.026
+            "playoff": 0.027
           }
         },
         "139896": {
           "H": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.068
+            "playoff": 0.078
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.069
+            "autoPromotion": 0.001,
+            "playoff": 0.068
           },
           "A": {
             "champion": 0.0,
             "autoPromotion": 0.001,
-            "playoff": 0.074
+            "playoff": 0.073
           }
         },
         "139897": {
@@ -539,18 +539,18 @@
         },
         "140510": {
           "H": {
-            "champion": 0.592,
-            "autoPromotion": 0.819,
-            "playoff": 0.177
+            "champion": 0.642,
+            "autoPromotion": 0.848,
+            "playoff": 0.147
           },
           "D": {
-            "champion": 0.613,
-            "autoPromotion": 0.836,
-            "playoff": 0.161
+            "champion": 0.644,
+            "autoPromotion": 0.855,
+            "playoff": 0.142
           },
           "A": {
-            "champion": 0.622,
-            "autoPromotion": 0.857,
+            "champion": 0.642,
+            "autoPromotion": 0.856,
             "playoff": 0.141
           }
         },
@@ -574,52 +574,52 @@
         "141252": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.006,
-            "playoff": 0.199
+            "autoPromotion": 0.001,
+            "playoff": 0.09
           },
           "D": {
-            "champion": 0.001,
-            "autoPromotion": 0.004,
-            "playoff": 0.192
+            "champion": 0.0,
+            "autoPromotion": 0.003,
+            "playoff": 0.101
           },
           "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.002,
-            "playoff": 0.195
+            "champion": 0.0,
+            "autoPromotion": 0.001,
+            "playoff": 0.099
           }
         },
         "139902": {
           "H": {
-            "champion": 0.001,
-            "autoPromotion": 0.008,
-            "playoff": 0.241
+            "champion": 0.004,
+            "autoPromotion": 0.026,
+            "playoff": 0.412
           },
           "D": {
-            "champion": 0.001,
-            "autoPromotion": 0.008,
-            "playoff": 0.236
+            "champion": 0.004,
+            "autoPromotion": 0.023,
+            "playoff": 0.431
           },
           "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.01,
-            "playoff": 0.23
+            "champion": 0.004,
+            "autoPromotion": 0.023,
+            "playoff": 0.389
           }
         },
         "139904": {
           "H": {
-            "champion": 0.044,
-            "autoPromotion": 0.154,
-            "playoff": 0.698
+            "champion": 0.049,
+            "autoPromotion": 0.189,
+            "playoff": 0.673
           },
           "D": {
-            "champion": 0.044,
-            "autoPromotion": 0.165,
-            "playoff": 0.684
+            "champion": 0.049,
+            "autoPromotion": 0.195,
+            "playoff": 0.661
           },
           "A": {
-            "champion": 0.043,
-            "autoPromotion": 0.153,
-            "playoff": 0.688
+            "champion": 0.047,
+            "autoPromotion": 0.195,
+            "playoff": 0.649
           }
         },
         "150625": {
@@ -641,36 +641,36 @@
         },
         "147070": {
           "H": {
-            "champion": 0.217,
-            "autoPromotion": 0.525,
-            "playoff": 0.447
+            "champion": 0.191,
+            "autoPromotion": 0.533,
+            "playoff": 0.443
           },
           "D": {
-            "champion": 0.222,
-            "autoPromotion": 0.567,
-            "playoff": 0.408
+            "champion": 0.196,
+            "autoPromotion": 0.534,
+            "playoff": 0.434
           },
           "A": {
-            "champion": 0.229,
-            "autoPromotion": 0.574,
-            "playoff": 0.402
+            "champion": 0.2,
+            "autoPromotion": 0.535,
+            "playoff": 0.434
           }
         },
         "147069": {
           "H": {
-            "champion": 0.01,
-            "autoPromotion": 0.045,
-            "playoff": 0.509
+            "champion": 0.009,
+            "autoPromotion": 0.044,
+            "playoff": 0.495
           },
           "D": {
-            "champion": 0.007,
+            "champion": 0.006,
             "autoPromotion": 0.042,
-            "playoff": 0.523
+            "playoff": 0.493
           },
           "A": {
-            "champion": 0.01,
-            "autoPromotion": 0.053,
-            "playoff": 0.508
+            "champion": 0.009,
+            "autoPromotion": 0.042,
+            "playoff": 0.505
           }
         },
         "141247": {
@@ -711,12 +711,12 @@
           "H": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.0
+            "playoff": 0.001
           },
           "D": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.001
+            "playoff": 0.0
           },
           "A": {
             "champion": 0.0,
@@ -743,94 +743,94 @@
         },
         "139903": {
           "H": {
-            "champion": 0.062,
-            "autoPromotion": 0.199,
-            "playoff": 0.662
+            "champion": 0.037,
+            "autoPromotion": 0.135,
+            "playoff": 0.637
           },
           "D": {
-            "champion": 0.065,
-            "autoPromotion": 0.208,
-            "playoff": 0.662
+            "champion": 0.04,
+            "autoPromotion": 0.133,
+            "playoff": 0.63
           },
           "A": {
-            "champion": 0.064,
-            "autoPromotion": 0.23,
-            "playoff": 0.636
+            "champion": 0.031,
+            "autoPromotion": 0.124,
+            "playoff": 0.625
           }
         },
         "139895": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.003,
-            "playoff": 0.166
+            "autoPromotion": 0.002,
+            "playoff": 0.124
           },
           "D": {
-            "champion": 0.001,
-            "autoPromotion": 0.006,
-            "playoff": 0.176
+            "champion": 0.0,
+            "autoPromotion": 0.002,
+            "playoff": 0.169
           },
           "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.166
+            "champion": 0.002,
+            "autoPromotion": 0.009,
+            "playoff": 0.252
           }
         },
         "141253": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.076
+            "autoPromotion": 0.002,
+            "playoff": 0.118
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.103
+            "autoPromotion": 0.001,
+            "playoff": 0.122
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.005,
-            "playoff": 0.19
+            "autoPromotion": 0.003,
+            "playoff": 0.108
           }
         },
         "139894": {
           "H": {
-            "champion": 0.072,
-            "autoPromotion": 0.239,
-            "playoff": 0.669
+            "champion": 0.068,
+            "autoPromotion": 0.217,
+            "playoff": 0.656
           },
           "D": {
-            "champion": 0.046,
-            "autoPromotion": 0.164,
-            "playoff": 0.688
+            "champion": 0.06,
+            "autoPromotion": 0.21,
+            "playoff": 0.664
           },
           "A": {
-            "champion": 0.03,
-            "autoPromotion": 0.11,
-            "playoff": 0.67
+            "champion": 0.064,
+            "autoPromotion": 0.21,
+            "playoff": 0.656
           }
         },
         "139883": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.063
+            "autoPromotion": 0.003,
+            "playoff": 0.096
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.072
+            "autoPromotion": 0.0,
+            "playoff": 0.062
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.073
+            "autoPromotion": 0.001,
+            "playoff": 0.04
           }
         }
       }
     },
     {
       "idEvent": "2492586",
-      "kickoffJst": "2026-12-06T14:00:00+09:00",
+      "kickoffJst": "2026-12-06T14:50:00+09:00",
       "home": {
         "idTeam": "141250",
         "short": "讃岐"
@@ -840,402 +840,43 @@
         "short": "福島"
       },
       "trialCounts": {
-        "H": 3671,
-        "D": 2256,
-        "A": 4073
-      },
-      "conditional": {
-        "141246": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.014
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.017
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.041
-          }
-        },
-        "139896": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.068
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.08
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.065
-          }
-        },
-        "139897": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "140510": {
-          "H": {
-            "champion": 0.598,
-            "autoPromotion": 0.827,
-            "playoff": 0.171
-          },
-          "D": {
-            "champion": 0.594,
-            "autoPromotion": 0.824,
-            "playoff": 0.172
-          },
-          "A": {
-            "champion": 0.617,
-            "autoPromotion": 0.843,
-            "playoff": 0.153
-          }
-        },
-        "139890": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "141252": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.19
-          },
-          "D": {
-            "champion": 0.001,
-            "autoPromotion": 0.005,
-            "playoff": 0.192
-          },
-          "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.004,
-            "playoff": 0.203
-          }
-        },
-        "139902": {
-          "H": {
-            "champion": 0.001,
-            "autoPromotion": 0.009,
-            "playoff": 0.228
-          },
-          "D": {
-            "champion": 0.003,
-            "autoPromotion": 0.009,
-            "playoff": 0.251
-          },
-          "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.007,
-            "playoff": 0.237
-          }
-        },
-        "139904": {
-          "H": {
-            "champion": 0.043,
-            "autoPromotion": 0.154,
-            "playoff": 0.693
-          },
-          "D": {
-            "champion": 0.05,
-            "autoPromotion": 0.161,
-            "playoff": 0.694
-          },
-          "A": {
-            "champion": 0.041,
-            "autoPromotion": 0.157,
-            "playoff": 0.688
-          }
-        },
-        "150625": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "147070": {
-          "H": {
-            "champion": 0.223,
-            "autoPromotion": 0.55,
-            "playoff": 0.423
-          },
-          "D": {
-            "champion": 0.23,
-            "autoPromotion": 0.546,
-            "playoff": 0.428
-          },
-          "A": {
-            "champion": 0.215,
-            "autoPromotion": 0.549,
-            "playoff": 0.425
-          }
-        },
-        "147069": {
-          "H": {
-            "champion": 0.01,
-            "autoPromotion": 0.047,
-            "playoff": 0.514
-          },
-          "D": {
-            "champion": 0.006,
-            "autoPromotion": 0.046,
-            "playoff": 0.514
-          },
-          "A": {
-            "champion": 0.011,
-            "autoPromotion": 0.045,
-            "playoff": 0.512
-          }
-        },
-        "141247": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "141250": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "139885": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.001
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "150223": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "139903": {
-          "H": {
-            "champion": 0.067,
-            "autoPromotion": 0.21,
-            "playoff": 0.666
-          },
-          "D": {
-            "champion": 0.059,
-            "autoPromotion": 0.205,
-            "playoff": 0.653
-          },
-          "A": {
-            "champion": 0.063,
-            "autoPromotion": 0.211,
-            "playoff": 0.649
-          }
-        },
-        "139895": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.165
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.003,
-            "playoff": 0.158
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.178
-          }
-        },
-        "141253": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.107
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.114
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.11
-          }
-        },
-        "139894": {
-          "H": {
-            "champion": 0.057,
-            "autoPromotion": 0.191,
-            "playoff": 0.682
-          },
-          "D": {
-            "champion": 0.058,
-            "autoPromotion": 0.197,
-            "playoff": 0.66
-          },
-          "A": {
-            "champion": 0.052,
-            "autoPromotion": 0.178,
-            "playoff": 0.677
-          }
-        },
-        "139883": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.078
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.066
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.06
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492587",
-      "kickoffJst": "2026-12-06T14:00:00+09:00",
-      "home": {
-        "idTeam": "139883",
-        "short": "愛媛"
-      },
-      "away": {
-        "idTeam": "139895",
-        "short": "琉球"
-      },
-      "trialCounts": {
-        "H": 4468,
-        "D": 2283,
-        "A": 3249
+        "H": 3588,
+        "D": 2204,
+        "A": 4208
       },
       "conditional": {
         "141246": {
           "H": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.024
+            "playoff": 0.013
           },
           "D": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.026
+            "playoff": 0.019
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.027
+            "autoPromotion": 0.001,
+            "playoff": 0.045
           }
         },
         "139896": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
+            "autoPromotion": 0.001,
             "playoff": 0.074
           },
           "D": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.071
+            "playoff": 0.073
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.063
+            "autoPromotion": 0.0,
+            "playoff": 0.075
           }
         },
         "139897": {
@@ -1257,378 +898,19 @@
         },
         "140510": {
           "H": {
-            "champion": 0.602,
-            "autoPromotion": 0.83,
-            "playoff": 0.168
+            "champion": 0.632,
+            "autoPromotion": 0.85,
+            "playoff": 0.147
           },
           "D": {
-            "champion": 0.621,
-            "autoPromotion": 0.837,
-            "playoff": 0.157
+            "champion": 0.656,
+            "autoPromotion": 0.849,
+            "playoff": 0.146
           },
           "A": {
-            "champion": 0.6,
-            "autoPromotion": 0.833,
-            "playoff": 0.164
-          }
-        },
-        "139890": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "141252": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.005,
-            "playoff": 0.196
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.2
-          },
-          "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.004,
-            "playoff": 0.193
-          }
-        },
-        "139902": {
-          "H": {
-            "champion": 0.001,
-            "autoPromotion": 0.008,
-            "playoff": 0.236
-          },
-          "D": {
-            "champion": 0.001,
-            "autoPromotion": 0.007,
-            "playoff": 0.237
-          },
-          "A": {
-            "champion": 0.002,
-            "autoPromotion": 0.01,
-            "playoff": 0.238
-          }
-        },
-        "139904": {
-          "H": {
-            "champion": 0.047,
-            "autoPromotion": 0.164,
-            "playoff": 0.696
-          },
-          "D": {
-            "champion": 0.04,
-            "autoPromotion": 0.151,
-            "playoff": 0.699
-          },
-          "A": {
-            "champion": 0.042,
-            "autoPromotion": 0.152,
-            "playoff": 0.681
-          }
-        },
-        "150625": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "147070": {
-          "H": {
-            "champion": 0.224,
-            "autoPromotion": 0.548,
-            "playoff": 0.426
-          },
-          "D": {
-            "champion": 0.216,
-            "autoPromotion": 0.551,
-            "playoff": 0.421
-          },
-          "A": {
-            "champion": 0.222,
-            "autoPromotion": 0.549,
-            "playoff": 0.426
-          }
-        },
-        "147069": {
-          "H": {
-            "champion": 0.01,
-            "autoPromotion": 0.049,
-            "playoff": 0.513
-          },
-          "D": {
-            "champion": 0.008,
-            "autoPromotion": 0.037,
-            "playoff": 0.522
-          },
-          "A": {
-            "champion": 0.009,
-            "autoPromotion": 0.047,
-            "playoff": 0.507
-          }
-        },
-        "141247": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "141250": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "139885": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.001
-          }
-        },
-        "150223": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "139903": {
-          "H": {
-            "champion": 0.063,
-            "autoPromotion": 0.202,
-            "playoff": 0.666
-          },
-          "D": {
-            "champion": 0.055,
-            "autoPromotion": 0.215,
-            "playoff": 0.652
-          },
-          "A": {
-            "champion": 0.07,
-            "autoPromotion": 0.215,
-            "playoff": 0.646
-          }
-        },
-        "139895": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.12
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.162
-          },
-          "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.008,
-            "playoff": 0.242
-          }
-        },
-        "141253": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.103
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.121
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.112
-          }
-        },
-        "139894": {
-          "H": {
-            "champion": 0.053,
-            "autoPromotion": 0.19,
-            "playoff": 0.682
-          },
-          "D": {
-            "champion": 0.06,
-            "autoPromotion": 0.192,
-            "playoff": 0.673
-          },
-          "A": {
-            "champion": 0.054,
-            "autoPromotion": 0.18,
-            "playoff": 0.666
-          }
-        },
-        "139883": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.098
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.057
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.035
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492589",
-      "kickoffJst": "2026-12-06T14:00:00+09:00",
-      "home": {
-        "idTeam": "141247",
-        "short": "鳥取"
-      },
-      "away": {
-        "idTeam": "139903",
-        "short": "鹿児島"
-      },
-      "trialCounts": {
-        "H": 2514,
-        "D": 2355,
-        "A": 5131
-      },
-      "conditional": {
-        "141246": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.03
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.023
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.025
-          }
-        },
-        "139896": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.084
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.063
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.066
-          }
-        },
-        "139897": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "140510": {
-          "H": {
-            "champion": 0.623,
+            "champion": 0.644,
             "autoPromotion": 0.856,
-            "playoff": 0.14
-          },
-          "D": {
-            "champion": 0.614,
-            "autoPromotion": 0.834,
-            "playoff": 0.161
-          },
-          "A": {
-            "champion": 0.593,
-            "autoPromotion": 0.821,
-            "playoff": 0.177
+            "playoff": 0.141
           }
         },
         "139890": {
@@ -1650,463 +932,104 @@
         },
         "141252": {
           "H": {
-            "champion": 0.001,
-            "autoPromotion": 0.004,
-            "playoff": 0.204
+            "champion": 0.0,
+            "autoPromotion": 0.003,
+            "playoff": 0.096
           },
           "D": {
-            "champion": 0.001,
-            "autoPromotion": 0.005,
-            "playoff": 0.206
+            "champion": 0.0,
+            "autoPromotion": 0.003,
+            "playoff": 0.1
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.187
+            "autoPromotion": 0.0,
+            "playoff": 0.092
           }
         },
         "139902": {
           "H": {
-            "champion": 0.001,
-            "autoPromotion": 0.009,
-            "playoff": 0.246
-          },
-          "D": {
-            "champion": 0.002,
-            "autoPromotion": 0.009,
-            "playoff": 0.241
-          },
-          "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.008,
-            "playoff": 0.231
-          }
-        },
-        "139904": {
-          "H": {
-            "champion": 0.044,
-            "autoPromotion": 0.175,
-            "playoff": 0.679
-          },
-          "D": {
-            "champion": 0.043,
-            "autoPromotion": 0.154,
-            "playoff": 0.697
-          },
-          "A": {
-            "champion": 0.044,
-            "autoPromotion": 0.149,
-            "playoff": 0.695
-          }
-        },
-        "150625": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "147070": {
-          "H": {
-            "champion": 0.226,
-            "autoPromotion": 0.562,
-            "playoff": 0.41
-          },
-          "D": {
-            "champion": 0.229,
-            "autoPromotion": 0.581,
-            "playoff": 0.394
-          },
-          "A": {
-            "champion": 0.216,
-            "autoPromotion": 0.527,
-            "playoff": 0.447
-          }
-        },
-        "147069": {
-          "H": {
-            "champion": 0.01,
-            "autoPromotion": 0.048,
-            "playoff": 0.524
-          },
-          "D": {
-            "champion": 0.008,
-            "autoPromotion": 0.045,
-            "playoff": 0.505
-          },
-          "A": {
-            "champion": 0.009,
-            "autoPromotion": 0.046,
-            "playoff": 0.511
-          }
-        },
-        "141247": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "141250": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "139885": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.001
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "150223": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "139903": {
-          "H": {
-            "champion": 0.036,
-            "autoPromotion": 0.127,
-            "playoff": 0.659
-          },
-          "D": {
-            "champion": 0.045,
-            "autoPromotion": 0.177,
-            "playoff": 0.676
-          },
-          "A": {
-            "champion": 0.086,
-            "autoPromotion": 0.264,
-            "playoff": 0.646
-          }
-        },
-        "139895": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.006,
-            "playoff": 0.174
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.178
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.003,
-            "playoff": 0.162
-          }
-        },
-        "141253": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.12
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.107
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.107
-          }
-        },
-        "139894": {
-          "H": {
-            "champion": 0.06,
-            "autoPromotion": 0.21,
-            "playoff": 0.655
-          },
-          "D": {
-            "champion": 0.057,
-            "autoPromotion": 0.19,
-            "playoff": 0.673
-          },
-          "A": {
-            "champion": 0.051,
-            "autoPromotion": 0.175,
-            "playoff": 0.685
-          }
-        },
-        "139883": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.074
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.076
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.061
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492592",
-      "kickoffJst": "2026-12-06T14:00:00+09:00",
-      "home": {
-        "idTeam": "147069",
-        "short": "奈良"
-      },
-      "away": {
-        "idTeam": "147070",
-        "short": "FC大阪"
-      },
-      "trialCounts": {
-        "H": 3764,
-        "D": 2453,
-        "A": 3783
-      },
-      "conditional": {
-        "141246": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.021
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.026
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.029
-          }
-        },
-        "139896": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.001,
-            "playoff": 0.058
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.066
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.083
-          }
-        },
-        "139897": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "140510": {
-          "H": {
-            "champion": 0.65,
-            "autoPromotion": 0.842,
-            "playoff": 0.154
-          },
-          "D": {
-            "champion": 0.6,
-            "autoPromotion": 0.83,
-            "playoff": 0.168
-          },
-          "A": {
-            "champion": 0.564,
-            "autoPromotion": 0.825,
-            "playoff": 0.172
-          }
-        },
-        "139890": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "141252": {
-          "H": {
-            "champion": 0.001,
-            "autoPromotion": 0.006,
-            "playoff": 0.179
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.004,
-            "playoff": 0.196
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.003,
-            "playoff": 0.212
-          }
-        },
-        "139902": {
-          "H": {
-            "champion": 0.002,
-            "autoPromotion": 0.011,
-            "playoff": 0.222
-          },
-          "D": {
-            "champion": 0.001,
-            "autoPromotion": 0.008,
-            "playoff": 0.23
-          },
-          "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.006,
-            "playoff": 0.256
-          }
-        },
-        "139904": {
-          "H": {
-            "champion": 0.044,
-            "autoPromotion": 0.165,
-            "playoff": 0.668
-          },
-          "D": {
-            "champion": 0.044,
-            "autoPromotion": 0.168,
-            "playoff": 0.687
-          },
-          "A": {
-            "champion": 0.043,
-            "autoPromotion": 0.142,
-            "playoff": 0.717
-          }
-        },
-        "150625": {
-          "H": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.0
-          }
-        },
-        "147070": {
-          "H": {
-            "champion": 0.156,
-            "autoPromotion": 0.455,
-            "playoff": 0.506
-          },
-          "D": {
-            "champion": 0.22,
-            "autoPromotion": 0.526,
-            "playoff": 0.448
-          },
-          "A": {
-            "champion": 0.287,
-            "autoPromotion": 0.657,
-            "playoff": 0.329
-          }
-        },
-        "147069": {
-          "H": {
-            "champion": 0.018,
-            "autoPromotion": 0.077,
-            "playoff": 0.594
+            "champion": 0.004,
+            "autoPromotion": 0.024,
+            "playoff": 0.419
           },
           "D": {
             "champion": 0.004,
-            "autoPromotion": 0.038,
-            "playoff": 0.486
+            "autoPromotion": 0.019,
+            "playoff": 0.401
           },
           "A": {
-            "champion": 0.003,
-            "autoPromotion": 0.02,
-            "playoff": 0.449
+            "champion": 0.004,
+            "autoPromotion": 0.026,
+            "playoff": 0.404
+          }
+        },
+        "139904": {
+          "H": {
+            "champion": 0.048,
+            "autoPromotion": 0.189,
+            "playoff": 0.668
+          },
+          "D": {
+            "champion": 0.057,
+            "autoPromotion": 0.208,
+            "playoff": 0.654
+          },
+          "A": {
+            "champion": 0.045,
+            "autoPromotion": 0.187,
+            "playoff": 0.662
+          }
+        },
+        "150625": {
+          "H": {
+            "champion": 0.0,
+            "autoPromotion": 0.0,
+            "playoff": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "autoPromotion": 0.0,
+            "playoff": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "autoPromotion": 0.0,
+            "playoff": 0.0
+          }
+        },
+        "147070": {
+          "H": {
+            "champion": 0.2,
+            "autoPromotion": 0.539,
+            "playoff": 0.433
+          },
+          "D": {
+            "champion": 0.185,
+            "autoPromotion": 0.534,
+            "playoff": 0.443
+          },
+          "A": {
+            "champion": 0.196,
+            "autoPromotion": 0.529,
+            "playoff": 0.439
+          }
+        },
+        "147069": {
+          "H": {
+            "champion": 0.008,
+            "autoPromotion": 0.043,
+            "playoff": 0.491
+          },
+          "D": {
+            "champion": 0.006,
+            "autoPromotion": 0.035,
+            "playoff": 0.504
+          },
+          "A": {
+            "champion": 0.01,
+            "autoPromotion": 0.047,
+            "playoff": 0.5
           }
         },
         "141247": {
@@ -2157,7 +1080,7 @@
           "A": {
             "champion": 0.0,
             "autoPromotion": 0.0,
-            "playoff": 0.001
+            "playoff": 0.0
           }
         },
         "150223": {
@@ -2179,87 +1102,87 @@
         },
         "139903": {
           "H": {
-            "champion": 0.069,
-            "autoPromotion": 0.228,
+            "champion": 0.038,
+            "autoPromotion": 0.14,
             "playoff": 0.626
           },
           "D": {
-            "champion": 0.066,
-            "autoPromotion": 0.217,
-            "playoff": 0.661
+            "champion": 0.029,
+            "autoPromotion": 0.124,
+            "playoff": 0.645
           },
           "A": {
-            "champion": 0.057,
-            "autoPromotion": 0.185,
-            "playoff": 0.684
+            "champion": 0.038,
+            "autoPromotion": 0.127,
+            "playoff": 0.629
           }
         },
         "139895": {
           "H": {
-            "champion": 0.0,
+            "champion": 0.001,
             "autoPromotion": 0.004,
-            "playoff": 0.158
+            "playoff": 0.183
           },
           "D": {
-            "champion": 0.0,
+            "champion": 0.001,
             "autoPromotion": 0.005,
-            "playoff": 0.171
+            "playoff": 0.18
           },
           "A": {
-            "champion": 0.001,
-            "autoPromotion": 0.003,
-            "playoff": 0.179
+            "champion": 0.0,
+            "autoPromotion": 0.005,
+            "playoff": 0.169
           }
         },
         "141253": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.101
+            "autoPromotion": 0.003,
+            "playoff": 0.118
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.124
+            "autoPromotion": 0.003,
+            "playoff": 0.113
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.109
+            "autoPromotion": 0.002,
+            "playoff": 0.114
           }
         },
         "139894": {
           "H": {
-            "champion": 0.061,
-            "autoPromotion": 0.207,
-            "playoff": 0.645
+            "champion": 0.069,
+            "autoPromotion": 0.205,
+            "playoff": 0.66
           },
           "D": {
-            "champion": 0.064,
-            "autoPromotion": 0.201,
-            "playoff": 0.668
+            "champion": 0.062,
+            "autoPromotion": 0.218,
+            "playoff": 0.648
           },
           "A": {
-            "champion": 0.043,
-            "autoPromotion": 0.159,
-            "playoff": 0.709
+            "champion": 0.064,
+            "autoPromotion": 0.217,
+            "playoff": 0.66
           }
         },
         "139883": {
           "H": {
             "champion": 0.0,
-            "autoPromotion": 0.002,
-            "playoff": 0.066
+            "autoPromotion": 0.001,
+            "playoff": 0.071
           },
           "D": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.068
+            "autoPromotion": 0.001,
+            "playoff": 0.073
           },
           "A": {
             "champion": 0.0,
-            "autoPromotion": 0.0,
-            "playoff": 0.07
+            "autoPromotion": 0.003,
+            "playoff": 0.067
           }
         }
       }
