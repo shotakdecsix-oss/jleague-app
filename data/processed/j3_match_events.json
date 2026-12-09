@@ -1,11 +1,11 @@
 {
   "meta": {
     "league": "j3",
-    "generatedAtJst": "2026-12-10T02:40:20+09:00",
+    "generatedAtJst": "2026-12-10T03:45:34+09:00",
     "windowHours": 36,
-    "candidateCount": 0,
+    "candidateCount": 1,
     "skippedPreKickoff": 0,
-    "fetchedCount": 0,
+    "fetchedCount": 1,
     "failed": [],
     "eventCount": 179
   },
@@ -81506,10 +81506,19 @@
       }
     },
     "2492585": {
-      "code": "120612",
-      "url": "https://www.jleague.jp/match/j3/2026/120612/livetxt/",
-      "fetchedAtJst": "2026-12-07T15:02:31+09:00",
+      "code": "120916",
+      "url": "https://www.jleague.jp/match/j3/2026/120916/livetxt/",
+      "fetchedAtJst": "2026-12-10T03:45:39+09:00",
       "goals": [
+        {
+          "minute": "87",
+          "club": "レノファ山口ＦＣ",
+          "player": "小澤 亮太",
+          "position": "MF 2",
+          "scoreAfter": "3-1",
+          "idTeam": "139894",
+          "playerId": null
+        },
         {
           "minute": "22",
           "club": "レノファ山口ＦＣ",
@@ -81518,10 +81527,238 @@
           "scoreAfter": "1-0",
           "idTeam": "139894",
           "playerId": "1645859"
+        },
+        {
+          "minute": "70",
+          "club": "ロアッソ熊本",
+          "player": "ベ ジョンミン",
+          "position": "FW 9",
+          "scoreAfter": "2-1",
+          "idTeam": "141253",
+          "playerId": "1645922"
+        },
+        {
+          "minute": "60",
+          "club": "レノファ山口ＦＣ",
+          "player": "喜岡 佳太",
+          "position": "DF 5",
+          "scoreAfter": "2-0",
+          "idTeam": "139894",
+          "playerId": "1629505"
         }
       ],
       "cards": [],
-      "subs": [],
+      "subs": [
+        {
+          "minute": "89",
+          "club": "レノファ山口ＦＣ",
+          "items": [
+            {
+              "variant": "in",
+              "position": "DF 3",
+              "name": "大岩 一貴",
+              "playerId": "1101478"
+            },
+            {
+              "variant": "out",
+              "position": "MF 24",
+              "name": "沼田 航征",
+              "playerId": "1627191"
+            }
+          ],
+          "idTeam": "139894"
+        },
+        {
+          "minute": "83",
+          "club": "レノファ山口ＦＣ",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 32",
+              "name": "伊藤 拓巳",
+              "playerId": "1640647"
+            },
+            {
+              "variant": "out",
+              "position": "MF 17",
+              "name": "田邉 光平",
+              "playerId": "1641540"
+            }
+          ],
+          "idTeam": "139894"
+        },
+        {
+          "minute": "83",
+          "club": "レノファ山口ＦＣ",
+          "items": [
+            {
+              "variant": "in",
+              "position": "FW 13",
+              "name": "渡邉 颯太",
+              "playerId": "1645965"
+            },
+            {
+              "variant": "out",
+              "position": "FW 70",
+              "name": "郡司 璃来",
+              "playerId": "1645859"
+            }
+          ],
+          "idTeam": "139894"
+        },
+        {
+          "minute": "81",
+          "club": "ロアッソ熊本",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 28",
+              "name": "吉岡 優希",
+              "playerId": "1646514"
+            },
+            {
+              "variant": "out",
+              "position": "MF 7",
+              "name": "藤井 皓也",
+              "playerId": "1642047"
+            }
+          ],
+          "idTeam": "141253"
+        },
+        {
+          "minute": "81",
+          "club": "ロアッソ熊本",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 11",
+              "name": "渡邉 怜歩",
+              "playerId": "1647675"
+            },
+            {
+              "variant": "out",
+              "position": "MF 29",
+              "name": "三品 直哉",
+              "playerId": "1645029"
+            }
+          ],
+          "idTeam": "141253"
+        },
+        {
+          "minute": "75",
+          "club": "ロアッソ熊本",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 17",
+              "name": "永井 颯太",
+              "playerId": "1633168"
+            },
+            {
+              "variant": "out",
+              "position": "MF 37",
+              "name": "小澤 秀充",
+              "playerId": "1636277"
+            }
+          ],
+          "idTeam": "141253"
+        },
+        {
+          "minute": "75",
+          "club": "ロアッソ熊本",
+          "items": [
+            {
+              "variant": "in",
+              "position": "FW 14",
+              "name": "石原 央羅",
+              "playerId": "1647350"
+            },
+            {
+              "variant": "out",
+              "position": "DF 3",
+              "name": "大西 遼太郎",
+              "playerId": "1624509"
+            }
+          ],
+          "idTeam": "141253"
+        },
+        {
+          "minute": "75",
+          "club": "ロアッソ熊本",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 42",
+              "name": "保竹 駿斗",
+              "playerId": "1659463"
+            },
+            {
+              "variant": "out",
+              "position": "MF 13",
+              "name": "飯星 明良",
+              "playerId": "1650519"
+            }
+          ],
+          "idTeam": "141253"
+        },
+        {
+          "minute": "67",
+          "club": "レノファ山口ＦＣ",
+          "items": [
+            {
+              "variant": "in",
+              "position": "FW 19",
+              "name": "山本 駿亮",
+              "playerId": "1632224"
+            },
+            {
+              "variant": "out",
+              "position": "FW 11",
+              "name": "藤岡 浩介",
+              "playerId": "1300038"
+            }
+          ],
+          "idTeam": "139894"
+        },
+        {
+          "minute": "67",
+          "club": "レノファ山口ＦＣ",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 88",
+              "name": "野村 直輝",
+              "playerId": "1400084"
+            },
+            {
+              "variant": "out",
+              "position": "FW 8",
+              "name": "野寄 和哉",
+              "playerId": "1639187"
+            }
+          ],
+          "idTeam": "139894"
+        },
+        {
+          "minute": "45",
+          "club": "ロアッソ熊本",
+          "items": [
+            {
+              "variant": "in",
+              "position": "MF 22",
+              "name": "松田 詠太郎",
+              "playerId": "1629502"
+            },
+            {
+              "variant": "out",
+              "position": "MF 39",
+              "name": "石田 凌太郎",
+              "playerId": "1619231"
+            }
+          ],
+          "idTeam": "141253"
+        }
+      ],
       "highlightVideoId": null,
       "daznVideoId": null,
       "daznSearchAttempts": 0,
@@ -81552,9 +81789,9 @@
               "number": "24"
             },
             {
-              "id": 1641540,
-              "name": "田邉 光平",
-              "number": "17"
+              "id": 1648837,
+              "name": "小澤",
+              "number": "2"
             },
             {
               "id": 1622191,
@@ -81567,9 +81804,9 @@
               "number": "6"
             },
             {
-              "id": 1648837,
-              "name": "小澤",
-              "number": "2"
+              "id": 1641540,
+              "name": "田邉 光平",
+              "number": "17"
             },
             {
               "id": 1639187,
@@ -81674,14 +81911,14 @@
               "number": "39"
             },
             {
-              "id": 1650519,
-              "name": "飯星 明良",
-              "number": "13"
-            },
-            {
               "id": 1618094,
               "name": "三島 頌平",
               "number": "15"
+            },
+            {
+              "id": 1650519,
+              "name": "飯星 明良",
+              "number": "13"
             },
             {
               "id": 1636277,
@@ -81712,10 +81949,28 @@
               "position": "GK"
             },
             {
+              "id": "1000193",
+              "name": "黒木 晃平",
+              "number": "2",
+              "position": "DF"
+            },
+            {
               "id": "1651811",
               "name": "伊藤 颯真",
               "number": "35",
               "position": "DF"
+            },
+            {
+              "id": "1647675",
+              "name": "渡邉 怜歩",
+              "number": "11",
+              "position": "MF"
+            },
+            {
+              "id": "1633168",
+              "name": "永井 颯太",
+              "number": "17",
+              "position": "MF"
             },
             {
               "id": "1629502",
