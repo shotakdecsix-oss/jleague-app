@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generatedAtJst": "2026-12-09T11:08:15+09:00",
+    "generatedAtJst": "2026-12-10T03:20:42+09:00",
     "competitionName": "天皇杯 JFA 第106回全日本サッカー選手権大会",
     "year": 2026,
     "sourceUrl": "https://www.jfa.jp/match/emperorscup_2026/match/schedule.json",
     "source": "JFA",
     "matchCount": 87,
-    "finishedCount": 72,
-    "clubMatchedCount": 69
+    "finishedCount": 80,
+    "clubMatchedCount": 73
   },
   "rounds": [
     "1回戦",
@@ -3740,12 +3740,32 @@
         "idTeam": "137714",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 1,
+        "away": 1,
+        "extra": true,
+        "pk": {
+          "home": 2,
+          "away": 3
+        }
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "minute": "28",
+            "name": "アンデルソン・ロペス",
+            "text": "28分 アンデルソン・ロペス"
+          }
+        ],
+        "away": [
+          {
+            "minute": "18",
+            "name": "小塚 和季",
+            "text": "18分 小塚 和季"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m73.html"
     },
@@ -3769,11 +3789,26 @@
         "idTeam": "137703",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 2,
+        "away": 0,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
+        "home": [
+          {
+            "minute": "18",
+            "name": "吉田 湊海",
+            "text": "18分 吉田 湊海"
+          },
+          {
+            "minute": "49",
+            "name": "松村 優太",
+            "text": "49分 松村 優太"
+          }
+        ],
         "away": []
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m74.html"
@@ -3798,12 +3833,42 @@
         "idTeam": "137704",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 2,
+        "away": 2,
+        "extra": true,
+        "pk": {
+          "home": 4,
+          "away": 3
+        }
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "minute": "41",
+            "name": "宇田 光史朗",
+            "text": "41分 宇田 光史朗"
+          },
+          {
+            "minute": "99",
+            "name": "駒沢 直哉",
+            "text": "99分 駒沢 直哉"
+          }
+        ],
+        "away": [
+          {
+            "minute": "32",
+            "name": "橋本 健人",
+            "text": "32分 橋本 健人"
+          },
+          {
+            "minute": "116",
+            "name": "安斎 颯馬",
+            "text": "116分 安斎 颯馬"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m75.html"
     },
@@ -3827,12 +3892,37 @@
         "idTeam": "137719",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 0,
+        "away": 4,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
         "home": [],
-        "away": []
+        "away": [
+          {
+            "minute": "6",
+            "name": "遠野 大弥",
+            "text": "6分 遠野 大弥"
+          },
+          {
+            "minute": "35",
+            "name": "二田 理央",
+            "text": "35分 二田 理央"
+          },
+          {
+            "minute": "74",
+            "name": "谷村 海那",
+            "text": "74分 谷村 海那"
+          },
+          {
+            "minute": "89",
+            "name": "宮市 亮",
+            "text": "89分 宮市 亮"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m76.html"
     },
@@ -3856,12 +3946,43 @@
         "idTeam": "139901",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 3,
+        "away": 2,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "minute": "44",
+            "name": "白崎 凌兵",
+            "text": "44分 白崎 凌兵"
+          },
+          {
+            "minute": "53",
+            "name": "松尾 佑介",
+            "text": "53分 松尾 佑介"
+          },
+          {
+            "minute": "66",
+            "name": "昌子 源",
+            "text": "66分 昌子 源"
+          }
+        ],
+        "away": [
+          {
+            "minute": "6",
+            "name": "松橋 優安",
+            "text": "6分 松橋 優安"
+          },
+          {
+            "minute": "87",
+            "name": "神田 奏真",
+            "text": "87分 神田 奏真"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m77.html"
     },
@@ -3885,11 +4006,31 @@
         "idTeam": "139884",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 3,
+        "away": 0,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
+        "home": [
+          {
+            "minute": "52",
+            "name": "山内 日向汰",
+            "text": "52分 山内 日向汰"
+          },
+          {
+            "minute": "63",
+            "name": "細谷 真大",
+            "text": "63分 細谷 真大"
+          },
+          {
+            "minute": "67",
+            "name": "弓場 堅真",
+            "text": "67分 弓場 堅真"
+          }
+        ],
         "away": []
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m78.html"
@@ -3914,12 +4055,33 @@
         "idTeam": "137713",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 1,
+        "away": 2,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "minute": "86",
+            "name": "新井 晴樹",
+            "text": "86分 新井 晴樹"
+          }
+        ],
+        "away": [
+          {
+            "minute": "42",
+            "name": "鮎川 峻",
+            "text": "42分 鮎川 峻"
+          },
+          {
+            "minute": "68",
+            "name": "前田 直輝",
+            "text": "68分 前田 直輝"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m79.html"
     },
@@ -3943,12 +4105,33 @@
         "idTeam": "137716",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 2,
+        "away": 1,
+        "extra": true
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "minute": "14",
+            "name": "イッサム・ジェバリ",
+            "text": "14分 イッサム・ジェバリ"
+          },
+          {
+            "minute": "114",
+            "name": "山下 諒也",
+            "text": "114分 山下 諒也"
+          }
+        ],
+        "away": [
+          {
+            "minute": "18",
+            "name": "安居 海渡",
+            "text": "18分 安居 海渡"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m80.html"
     },
@@ -3961,16 +4144,16 @@
       "venue": "",
       "venueFull": "",
       "home": {
-        "name": "No.73の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "清水エスパルス",
+        "qualification": "J1",
+        "idTeam": "137714",
+        "league": "j1"
       },
       "away": {
-        "name": "No.74の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "鹿島アントラーズ",
+        "qualification": "J1",
+        "idTeam": "137707",
+        "league": "j1"
       },
       "score": null,
       "finished": false,
@@ -3990,16 +4173,16 @@
       "venue": "",
       "venueFull": "",
       "home": {
-        "name": "No.75の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "横浜ＦＣ",
+        "qualification": "J2",
+        "idTeam": "137720",
+        "league": "j2"
       },
       "away": {
-        "name": "No.76の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "横浜Ｆ・マリノス",
+        "qualification": "J1",
+        "idTeam": "137719",
+        "league": "j1"
       },
       "score": null,
       "finished": false,
@@ -4019,16 +4202,16 @@
       "venue": "",
       "venueFull": "",
       "home": {
-        "name": "No.77の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "ＦＣ町田ゼルビア",
+        "qualification": "J1",
+        "idTeam": "139889",
+        "league": "j1"
       },
       "away": {
-        "name": "No.78の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "柏レイソル",
+        "qualification": "J1",
+        "idTeam": "137708",
+        "league": "j1"
       },
       "score": null,
       "finished": false,
@@ -4048,16 +4231,16 @@
       "venue": "",
       "venueFull": "",
       "home": {
-        "name": "No.79の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "サンフレッチェ広島",
+        "qualification": "J1",
+        "idTeam": "137713",
+        "league": "j1"
       },
       "away": {
-        "name": "No.80の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "ガンバ大阪",
+        "qualification": "J1",
+        "idTeam": "137705",
+        "league": "j1"
       },
       "score": null,
       "finished": false,
