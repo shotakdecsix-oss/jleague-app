@@ -1,7 +1,7 @@
 {
   "meta": {
     "league": "j2",
-    "generatedAtJst": "2026-12-13T14:05:04+09:00",
+    "generatedAtJst": "2026-12-13T14:10:04+09:00",
     "windowHours": 36,
     "candidateCount": 10,
     "skippedPreKickoff": 0,
@@ -83831,7 +83831,7 @@
     "2551917": {
       "code": "121204",
       "url": "https://www.jleague.jp/match/j2/2026/121204/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:05:34+09:00",
+      "fetchedAtJst": "2026-12-13T14:10:34+09:00",
       "goals": [
         {
           "minute": "92",
@@ -84272,7 +84272,7 @@
     "2551918": {
       "code": "121205",
       "url": "https://www.jleague.jp/match/j2/2026/121205/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:05:40+09:00",
+      "fetchedAtJst": "2026-12-13T14:10:39+09:00",
       "goals": [
         {
           "minute": "80",
@@ -84734,7 +84734,7 @@
     "2551919": {
       "code": "121208",
       "url": "https://www.jleague.jp/match/j2/2026/121208/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:05:44+09:00",
+      "fetchedAtJst": "2026-12-13T14:10:43+09:00",
       "goals": [
         {
           "minute": "88",
@@ -85244,7 +85244,7 @@
     "2551920": {
       "code": "121209",
       "url": "https://www.jleague.jp/match/j2/2026/121209/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:05:48+09:00",
+      "fetchedAtJst": "2026-12-13T14:10:48+09:00",
       "goals": [
         {
           "minute": "29",
@@ -85739,7 +85739,7 @@
     "2551921": {
       "code": "121206",
       "url": "https://www.jleague.jp/match/j2/2026/121206/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:05:53+09:00",
+      "fetchedAtJst": "2026-12-13T14:10:53+09:00",
       "goals": [
         {
           "minute": "63",
@@ -86219,7 +86219,7 @@
     "2551922": {
       "code": "121207",
       "url": "https://www.jleague.jp/match/j2/2026/121207/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:05:57+09:00",
+      "fetchedAtJst": "2026-12-13T14:10:58+09:00",
       "goals": [
         {
           "minute": "94",
@@ -86684,7 +86684,7 @@
     "2551923": {
       "code": "121210",
       "url": "https://www.jleague.jp/match/j2/2026/121210/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:06:02+09:00",
+      "fetchedAtJst": "2026-12-13T14:11:03+09:00",
       "goals": [],
       "cards": [
         {
@@ -87082,12 +87082,12 @@
     "2551924": {
       "code": "121309",
       "url": "https://www.jleague.jp/match/j2/2026/121309/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:06:05+09:00",
+      "fetchedAtJst": "2026-12-13T14:11:06+09:00",
       "goals": [],
       "cards": [],
       "subs": [
         {
-          "minute": "45",
+          "minute": null,
           "club": "モンテディオ山形",
           "items": [
             {
@@ -87095,6 +87095,12 @@
               "position": "MF 8",
               "name": "土居 聖真",
               "playerId": "1100134"
+            },
+            {
+              "variant": "out",
+              "position": "MF 7",
+              "name": "中村 亮太朗",
+              "playerId": "1627189"
             }
           ],
           "idTeam": "139892"
@@ -87338,9 +87344,19 @@
     "2551925": {
       "code": "121311",
       "url": "https://www.jleague.jp/match/j2/2026/121311/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:06:09+09:00",
+      "fetchedAtJst": "2026-12-13T14:11:10+09:00",
       "goals": [],
-      "cards": [],
+      "cards": [
+        {
+          "minute": "5",
+          "type": "yellow",
+          "player": "星 雄次",
+          "position": "MF 19",
+          "club": "アルビレックス新潟",
+          "idTeam": "139881",
+          "playerId": "1500624"
+        }
+      ],
       "subs": [],
       "highlightVideoId": null,
       "daznVideoId": null,
@@ -87580,7 +87596,7 @@
     "2551926": {
       "code": "121310",
       "url": "https://www.jleague.jp/match/j2/2026/121310/livetxt/",
-      "fetchedAtJst": "2026-12-13T14:06:12+09:00",
+      "fetchedAtJst": "2026-12-13T14:11:13+09:00",
       "goals": [],
       "cards": [],
       "subs": [],
@@ -87629,24 +87645,24 @@
               "number": "26"
             },
             {
-              "id": 900449,
-              "name": "奥埜 博亮",
-              "number": "25"
-            },
-            {
               "id": 1650536,
               "name": "石橋 瀬凪",
               "number": "20"
             },
             {
-              "id": 1600514,
-              "name": "山田 寛人",
-              "number": "34"
-            },
-            {
               "id": 1630209,
               "name": "西野 太陽",
               "number": "19"
+            },
+            {
+              "id": 900449,
+              "name": "奥埜 博亮",
+              "number": "25"
+            },
+            {
+              "id": 1600514,
+              "name": "山田 寛人",
+              "number": "34"
             }
           ],
           "bench": [
