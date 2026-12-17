@@ -1,7 +1,7 @@
 {
   "meta": {
     "league": "j1",
-    "generatedAtJst": "2026-12-17T06:19:14+09:00",
+    "generatedAtJst": "2026-12-17T15:20:48+09:00",
     "trials": 10000,
     "windowStartJst": "2026-12-19T13:00:00+09:00",
     "windowEndJst": "2026-12-22T13:00:00+09:00",
@@ -10,23 +10,23 @@
   "baseline": {
     "137707": {
       "champion": 0.0,
-      "relegation": 0.001
+      "relegation": 0.0
     },
     "137716": {
       "champion": 0.0,
-      "relegation": 0.049
+      "relegation": 0.05
     },
     "137708": {
-      "champion": 0.014,
+      "champion": 0.012,
       "relegation": 0.0
     },
     "139886": {
       "champion": 0.0,
-      "relegation": 0.051
+      "relegation": 0.053
     },
     "139891": {
       "champion": 0.0,
-      "relegation": 0.213
+      "relegation": 0.203
     },
     "137704": {
       "champion": 0.886,
@@ -34,10 +34,10 @@
     },
     "139901": {
       "champion": 0.0,
-      "relegation": 0.545
+      "relegation": 0.544
     },
     "139889": {
-      "champion": 0.072,
+      "champion": 0.071,
       "relegation": 0.0
     },
     "137709": {
@@ -50,26 +50,26 @@
     },
     "137714": {
       "champion": 0.0,
-      "relegation": 0.189
+      "relegation": 0.192
     },
     "137710": {
       "champion": 0.0,
-      "relegation": 0.034
+      "relegation": 0.036
     },
     "139888": {
       "champion": 0.0,
-      "relegation": 0.02
+      "relegation": 0.022
     },
     "137705": {
       "champion": 0.0,
-      "relegation": 0.055
+      "relegation": 0.056
     },
     "137703": {
       "champion": 0.0,
-      "relegation": 0.434
+      "relegation": 0.435
     },
     "137717": {
-      "champion": 0.003,
+      "champion": 0.004,
       "relegation": 0.0
     },
     "139884": {
@@ -77,16 +77,16 @@
       "relegation": 0.004
     },
     "137713": {
-      "champion": 0.025,
+      "champion": 0.027,
       "relegation": 0.0
     },
     "139882": {
       "champion": 0.0,
-      "relegation": 0.978
+      "relegation": 0.98
     },
     "139899": {
       "champion": 0.0,
-      "relegation": 0.429
+      "relegation": 0.426
     }
   },
   "matches": [
@@ -102,15 +102,15 @@
         "short": "C大阪"
       },
       "trialCounts": {
-        "H": 5960,
-        "D": 2104,
-        "A": 1936
+        "H": 5912,
+        "D": 2069,
+        "A": 2019
       },
       "conditional": {
         "137707": {
           "H": {
             "champion": 0.0,
-            "relegation": 0.001
+            "relegation": 0.0
           },
           "D": {
             "champion": 0.0,
@@ -118,17 +118,316 @@
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.001
+            "relegation": 0.0
           }
         },
         "137716": {
           "H": {
             "champion": 0.0,
-            "relegation": 0.046
+            "relegation": 0.051
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.05
+            "relegation": 0.044
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.052
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.011,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.015,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.013,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.028
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.08
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.096
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.198
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.203
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.219
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.884,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.889,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.887,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.534
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.545
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.572
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.073,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.066,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.07,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.19
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.19
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.196
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.036
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.031
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.041
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.022
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.02
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.025
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.052
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.048
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.073
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.488
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.417
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.296
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.003,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.005,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.003
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.005
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.003
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.028,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.025,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.025,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.979
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.978
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.984
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.416
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.438
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.442
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492975",
+      "kickoffJst": "2026-12-19T13:00:00+09:00",
+      "home": {
+        "idTeam": "139888",
+        "short": "京都"
+      },
+      "away": {
+        "idTeam": "139884",
+        "short": "岡山"
+      },
+      "trialCounts": {
+        "H": 4871,
+        "D": 2554,
+        "A": 2575
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.001
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.045
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.055
           },
           "A": {
             "champion": 0.0,
@@ -137,11 +436,11 @@
         },
         "137708": {
           "H": {
-            "champion": 0.015,
+            "champion": 0.013,
             "relegation": 0.0
           },
           "D": {
-            "champion": 0.013,
+            "champion": 0.012,
             "relegation": 0.0
           },
           "A": {
@@ -152,605 +451,7 @@
         "139886": {
           "H": {
             "champion": 0.0,
-            "relegation": 0.027
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.065
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.107
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.21
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.204
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.23
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.886,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.891,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.881,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.535
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.55
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.571
-          }
-        },
-        "139889": {
-          "H": {
-            "champion": 0.07,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.071,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.077,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.001,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.18
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.192
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.212
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.037
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.028
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.03
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.021
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.016
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.021
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.05
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.061
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.062
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.488
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.423
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.279
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.003,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.003,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.001,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.003
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.003
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.006
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.025,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.022,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.029,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.98
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.974
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.975
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.421
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.433
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.451
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492976",
-      "kickoffJst": "2026-12-19T14:00:00+09:00",
-      "home": {
-        "idTeam": "139891",
-        "short": "水戸"
-      },
-      "away": {
-        "idTeam": "137704",
-        "short": "FC東京"
-      },
-      "trialCounts": {
-        "H": 1473,
-        "D": 2189,
-        "A": 6338
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.002
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.001
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.048
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.048
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.016,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.023,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.01,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.054
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.05
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.127
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.183
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.243
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.828,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.847,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.913,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.563
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.556
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.538
-          }
-        },
-        "139889": {
-          "H": {
-            "champion": 0.105,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.094,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.056,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.001,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.193
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.184
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.19
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.039
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.031
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.034
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.027
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.022
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.018
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.066
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.056
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.051
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.44
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.437
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.432
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.006,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.003,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.002,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.007
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.004
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.003
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.044,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.032,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.018,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.98
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.977
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.977
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.456
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.444
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.417
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492977",
-      "kickoffJst": "2026-12-19T14:00:00+09:00",
-      "home": {
-        "idTeam": "137710",
-        "short": "名古屋"
-      },
-      "away": {
-        "idTeam": "137713",
-        "short": "広島"
-      },
-      "trialCounts": {
-        "H": 2577,
-        "D": 2476,
-        "A": 4947
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.001
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.049
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.048
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.049
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.013,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.017,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.013,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.055
+            "relegation": 0.053
           },
           "D": {
             "champion": 0.0,
@@ -758,30 +459,30 @@
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.048
+            "relegation": 0.052
           }
         },
         "139891": {
           "H": {
             "champion": 0.0,
-            "relegation": 0.21
+            "relegation": 0.207
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.214
+            "relegation": 0.199
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.213
+            "relegation": 0.2
           }
         },
         "137704": {
           "H": {
-            "champion": 0.896,
+            "champion": 0.889,
             "relegation": 0.0
           },
           "D": {
-            "champion": 0.893,
+            "champion": 0.888,
             "relegation": 0.0
           },
           "A": {
@@ -792,1809 +493,15 @@
         "139901": {
           "H": {
             "champion": 0.0,
-            "relegation": 0.544
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.543
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.547
-          }
-        },
-        "139889": {
-          "H": {
-            "champion": 0.078,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.068,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.071,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.203
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.186
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.183
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.014
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.032
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.045
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.021
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.021
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.019
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.057
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.055
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.438
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.437
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.431
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.002,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.003,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.003,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.004
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.004
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.003
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.011,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.019,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.035,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.977
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.982
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.975
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.432
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.424
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.43
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492970",
-      "kickoffJst": "2026-12-19T14:30:00+09:00",
-      "home": {
-        "idTeam": "139882",
-        "short": "福岡"
-      },
-      "away": {
-        "idTeam": "137714",
-        "short": "清水"
-      },
-      "trialCounts": {
-        "H": 4368,
-        "D": 2759,
-        "A": 2873
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.046
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.048
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.053
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.016,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.013,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.013,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.049
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.052
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.204
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.21
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.227
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.881,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.888,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.891,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.539
-          },
-          "D": {
-            "champion": 0.0,
             "relegation": 0.545
           },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.557
-          }
-        },
-        "139889": {
-          "H": {
-            "champion": 0.075,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.074,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.065,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.001,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.001,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.241
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.19
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.109
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.033
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.031
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.038
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.02
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.019
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.021
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.056
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.056
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.421
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.435
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.452
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.002,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.004,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.002,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.003
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.003
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.006
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.026,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.021,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.027,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.965
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.986
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.989
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.419
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.433
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.44
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492979",
-      "kickoffJst": "2026-12-19T14:30:00+09:00",
-      "home": {
-        "idTeam": "139899",
-        "short": "長崎"
-      },
-      "away": {
-        "idTeam": "137716",
-        "short": "浦和"
-      },
-      "trialCounts": {
-        "H": 5166,
-        "D": 2317,
-        "A": 2517
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.001
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.068
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.043
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.014
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.015,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.013,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.013,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.053
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.044
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.052
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.226
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.199
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.198
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.887,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.885,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.886,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.564
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.533
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.52
-          }
-        },
-        "139889": {
-          "H": {
-            "champion": 0.069,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.076,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.074,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.203
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.186
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.162
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.036
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.037
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.027
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.023
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.021
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.013
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.055
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.054
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.054
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.449
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.42
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.416
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.004,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.001,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.002,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.005
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.004
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.026,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.024,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.025,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.981
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.972
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.977
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.336
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.491
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.563
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492973",
-      "kickoffJst": "2026-12-19T15:00:00+09:00",
-      "home": {
-        "idTeam": "137707",
-        "short": "鹿島"
-      },
-      "away": {
-        "idTeam": "139901",
-        "short": "東京V"
-      },
-      "trialCounts": {
-        "H": 6720,
-        "D": 1876,
-        "A": 1404
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.004
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.046
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.046
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.065
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.014,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.015,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.012,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.049
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.049
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.204
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.217
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.247
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.889,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.881,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.877,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.589
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.508
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.389
-          }
-        },
-        "139889": {
-          "H": {
-            "champion": 0.07,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.074,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.079,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.183
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.196
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.209
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.033
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.032
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.039
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.019
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.022
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.021
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.055
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.071
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.42
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.457
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.469
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.003,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.002,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.004,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.004
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.002
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.004
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.023,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.028,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.028,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.976
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.981
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.979
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.423
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.434
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.452
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492978",
-      "kickoffJst": "2026-12-19T15:00:00+09:00",
-      "home": {
-        "idTeam": "137717",
-        "short": "神戸"
-      },
-      "away": {
-        "idTeam": "137719",
-        "short": "横浜FM"
-      },
-      "trialCounts": {
-        "H": 4870,
-        "D": 2645,
-        "A": 2485
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.001
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.046
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.055
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.046
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.015,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.013,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.012,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.055
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.049
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.044
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.217
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.206
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.21
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.882,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.893,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.887,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.553
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.536
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.541
-          }
-        },
-        "139889": {
-          "H": {
-            "champion": 0.071,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.068,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.077,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.184
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.2
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.186
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.033
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.035
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.035
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.021
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.019
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.02
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.057
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.053
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.433
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.428
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.442
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.004,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.002,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.003
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.005
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.004
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.027,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.023,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.023,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.977
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.978
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.977
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.42
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.437
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.439
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492972",
-      "kickoffJst": "2026-12-19T16:00:00+09:00",
-      "home": {
-        "idTeam": "137705",
-        "short": "G大阪"
-      },
-      "away": {
-        "idTeam": "139889",
-        "short": "町田"
-      },
-      "trialCounts": {
-        "H": 2236,
-        "D": 2581,
-        "A": 5183
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.001
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.052
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.044
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.049
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.018,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.016,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.011,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.049
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.057
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.048
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.222
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.213
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.209
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.909,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.899,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.87,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.551
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.554
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.538
-          }
-        },
-        "139889": {
-          "H": {
-            "champion": 0.037,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.056,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.095,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.001,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.193
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.193
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.185
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.034
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.031
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.035
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.02
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.025
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.018
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.026
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.05
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.069
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.459
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.423
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.429
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.002,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.003,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.003,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.004
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.003
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.004
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.034,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.026,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.021,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.978
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.974
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.979
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.411
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.432
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.435
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492974",
-      "kickoffJst": "2026-12-19T16:00:00+09:00",
-      "home": {
-        "idTeam": "137709",
-        "short": "川崎F"
-      },
-      "away": {
-        "idTeam": "137708",
-        "short": "柏"
-      },
-      "trialCounts": {
-        "H": 4750,
-        "D": 2195,
-        "A": 3055
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.001
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.001
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.049
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.056
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.043
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.009,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.01,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.024,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.05
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.051
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.215
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.209
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.211
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.896,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.882,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.875,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.539
-          },
           "D": {
             "champion": 0.0,
-            "relegation": 0.557
+            "relegation": 0.552
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.548
+            "relegation": 0.534
           }
         },
         "139889": {
@@ -2603,310 +510,11 @@
             "relegation": 0.0
           },
           "D": {
-            "champion": 0.077,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.074,
-            "relegation": 0.0
-          }
-        },
-        "137709": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137719": {
-          "H": {
-            "champion": 0.001,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.0
-          }
-        },
-        "137714": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.183
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.205
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.187
-          }
-        },
-        "137710": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.036
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.028
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.036
-          }
-        },
-        "139888": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.02
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.016
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.023
-          }
-        },
-        "137705": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.053
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.051
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.059
-          }
-        },
-        "137703": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.437
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.429
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.432
-          }
-        },
-        "137717": {
-          "H": {
-            "champion": 0.003,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.004,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.002,
-            "relegation": 0.0
-          }
-        },
-        "139884": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.005
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.004
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.002
-          }
-        },
-        "137713": {
-          "H": {
-            "champion": 0.023,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.027,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.026,
-            "relegation": 0.0
-          }
-        },
-        "139882": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.98
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.976
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.974
-          }
-        },
-        "139899": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.431
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.417
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.434
-          }
-        }
-      }
-    },
-    {
-      "idEvent": "2492975",
-      "kickoffJst": "2026-12-19T20:00:00+09:00",
-      "home": {
-        "idTeam": "139888",
-        "short": "京都"
-      },
-      "away": {
-        "idTeam": "139884",
-        "short": "岡山"
-      },
-      "trialCounts": {
-        "H": 4930,
-        "D": 2467,
-        "A": 2603
-      },
-      "conditional": {
-        "137707": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.002
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.001
-          }
-        },
-        "137716": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.049
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.05
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.046
-          }
-        },
-        "137708": {
-          "H": {
-            "champion": 0.014,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.014,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.014,
-            "relegation": 0.0
-          }
-        },
-        "139886": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.052
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.049
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.051
-          }
-        },
-        "139891": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.213
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.211
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.213
-          }
-        },
-        "137704": {
-          "H": {
-            "champion": 0.887,
-            "relegation": 0.0
-          },
-          "D": {
-            "champion": 0.883,
-            "relegation": 0.0
-          },
-          "A": {
-            "champion": 0.887,
-            "relegation": 0.0
-          }
-        },
-        "139901": {
-          "H": {
-            "champion": 0.0,
-            "relegation": 0.549
-          },
-          "D": {
-            "champion": 0.0,
-            "relegation": 0.549
-          },
-          "A": {
-            "champion": 0.0,
-            "relegation": 0.535
-          }
-        },
-        "139889": {
-          "H": {
             "champion": 0.07,
             "relegation": 0.0
           },
-          "D": {
-            "champion": 0.073,
-            "relegation": 0.0
-          },
           "A": {
-            "champion": 0.074,
+            "champion": 0.078,
             "relegation": 0.0
           }
         },
@@ -2945,11 +553,11 @@
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.193
+            "relegation": 0.201
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.187
+            "relegation": 0.188
           }
         },
         "137710": {
@@ -2959,39 +567,39 @@
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.033
+            "relegation": 0.035
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.035
+            "relegation": 0.041
           }
         },
         "139888": {
           "H": {
             "champion": 0.0,
-            "relegation": 0.01
+            "relegation": 0.013
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.029
+            "relegation": 0.02
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.032
+            "relegation": 0.043
           }
         },
         "137705": {
           "H": {
             "champion": 0.0,
-            "relegation": 0.057
+            "relegation": 0.059
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.05
+            "relegation": 0.054
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.054
+            "relegation": 0.051
           }
         },
         "137703": {
@@ -3001,7 +609,7 @@
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.428
+            "relegation": 0.431
           },
           "A": {
             "champion": 0.0,
@@ -3010,15 +618,314 @@
         },
         "137717": {
           "H": {
-            "champion": 0.003,
+            "champion": 0.004,
             "relegation": 0.0
           },
           "D": {
-            "champion": 0.002,
+            "champion": 0.003,
             "relegation": 0.0
           },
           "A": {
-            "champion": 0.002,
+            "champion": 0.004,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.006
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.001
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.001
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.027,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.027,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.028,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.981
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.977
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.981
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.431
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.423
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.419
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492976",
+      "kickoffJst": "2026-12-19T14:00:00+09:00",
+      "home": {
+        "idTeam": "139891",
+        "short": "水戸"
+      },
+      "away": {
+        "idTeam": "137704",
+        "short": "FC東京"
+      },
+      "trialCounts": {
+        "H": 1469,
+        "D": 2202,
+        "A": 6329
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.001
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.059
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.054
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.046
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.022,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.012,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.01,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.052
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.053
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.053
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.103
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.177
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.236
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.812,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.861,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.911,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.558
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.555
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.536
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.112,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.09,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.055,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.001,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.218
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.192
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.185
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.037
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.04
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.035
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.019
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.026
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.022
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.057
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.053
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.057
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.453
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.45
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.425
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.01,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.003,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.003,
             "relegation": 0.0
           }
         },
@@ -3029,16 +936,913 @@
           },
           "D": {
             "champion": 0.0,
+            "relegation": 0.003
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.003
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.044,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.033,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.021,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.984
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.979
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.979
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.455
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.418
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.422
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492977",
+      "kickoffJst": "2026-12-19T14:00:00+09:00",
+      "home": {
+        "idTeam": "137710",
+        "short": "名古屋"
+      },
+      "away": {
+        "idTeam": "137713",
+        "short": "広島"
+      },
+      "trialCounts": {
+        "H": 2643,
+        "D": 2613,
+        "A": 4744
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.051
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.057
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.046
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.011,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.016,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.011,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.055
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.053
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.051
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.204
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.199
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.205
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.894,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.9,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.874,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.557
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.541
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.538
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.075,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.062,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.073,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.001,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.001,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.193
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.186
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.194
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.013
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.033
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.051
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.02
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.022
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.024
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.054
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.055
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.057
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.446
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.44
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.426
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.003,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.004,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.003
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.005
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.003
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.016,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.019,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.038,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.984
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.973
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.981
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.421
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.436
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.423
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492970",
+      "kickoffJst": "2026-12-19T14:30:00+09:00",
+      "home": {
+        "idTeam": "139882",
+        "short": "福岡"
+      },
+      "away": {
+        "idTeam": "137714",
+        "short": "清水"
+      },
+      "trialCounts": {
+        "H": 4251,
+        "D": 2871,
+        "A": 2878
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.048
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.045
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.057
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.014,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.011,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.01,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.056
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.046
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.055
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.204
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.2
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.205
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.882,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.887,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.89,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.532
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.541
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.564
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.07,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.076,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.067,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.244
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.195
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.11
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.04
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.033
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.034
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.022
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.023
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.023
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.054
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.058
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.056
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.417
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.451
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.443
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.003,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.003,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
             "relegation": 0.004
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.002
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.005
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.029,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.022,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.028,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.967
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.986
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.993
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.412
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.417
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.454
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492979",
+      "kickoffJst": "2026-12-19T14:30:00+09:00",
+      "home": {
+        "idTeam": "139899",
+        "short": "長崎"
+      },
+      "away": {
+        "idTeam": "137716",
+        "short": "浦和"
+      },
+      "trialCounts": {
+        "H": 5149,
+        "D": 2320,
+        "A": 2531
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
           },
           "A": {
             "champion": 0.0,
             "relegation": 0.001
           }
         },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.07
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.043
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.016
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.011,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.013,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.014,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.057
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.049
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.048
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.211
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.189
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.2
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.887,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.886,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.883,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.555
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.553
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.512
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.071,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.07,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.07,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.202
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.175
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.186
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.04
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.033
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.033
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.027
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.02
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.016
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.058
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.058
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.049
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.448
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.425
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.417
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.003,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.003
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.005
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.003
+          }
+        },
         "137713": {
           "H": {
-            "champion": 0.025,
+            "champion": 0.026,
             "relegation": 0.0
           },
           "D": {
@@ -3046,7 +1850,306 @@
             "relegation": 0.0
           },
           "A": {
-            "champion": 0.022,
+            "champion": 0.028,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.982
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.976
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.979
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.348
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.473
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.54
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492973",
+      "kickoffJst": "2026-12-19T15:00:00+09:00",
+      "home": {
+        "idTeam": "137707",
+        "short": "鹿島"
+      },
+      "away": {
+        "idTeam": "139901",
+        "short": "東京V"
+      },
+      "trialCounts": {
+        "H": 6800,
+        "D": 1860,
+        "A": 1340
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.002
+          }
+        },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.046
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.055
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.065
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.012,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.015,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.009,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.053
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.054
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.051
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.197
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.21
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.227
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.883,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.881,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.906,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.587
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.512
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.37
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.072,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.072,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.063,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.182
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.201
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.228
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.037
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.032
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.036
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.021
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.025
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.025
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.05
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.066
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.069
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.423
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.44
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.485
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.004,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.003
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.003
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.005
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.028,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.028,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.019,
             "relegation": 0.0
           }
         },
@@ -3057,11 +2160,908 @@
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.976
+            "relegation": 0.983
           },
           "A": {
             "champion": 0.0,
+            "relegation": 0.984
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.423
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.417
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.453
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492978",
+      "kickoffJst": "2026-12-19T15:00:00+09:00",
+      "home": {
+        "idTeam": "137717",
+        "short": "神戸"
+      },
+      "away": {
+        "idTeam": "137719",
+        "short": "横浜FM"
+      },
+      "trialCounts": {
+        "H": 4916,
+        "D": 2601,
+        "A": 2483
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.001
+          }
+        },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.049
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.053
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.049
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.013,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.01,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.013,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.056
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.05
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.049
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.203
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.195
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.213
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.887,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.889,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.881,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.542
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.55
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.54
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.067,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.071,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.078,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.001,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.192
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.193
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.19
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.039
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.032
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.036
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.02
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.022
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.028
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.057
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.057
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.053
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.433
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.442
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.431
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.006,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.003,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.001,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.003
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.002
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.007
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.028,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.027,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.026,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.981
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.982
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.975
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.426
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.423
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.429
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492972",
+      "kickoffJst": "2026-12-19T16:00:00+09:00",
+      "home": {
+        "idTeam": "137705",
+        "short": "G大阪"
+      },
+      "away": {
+        "idTeam": "139889",
+        "short": "町田"
+      },
+      "trialCounts": {
+        "H": 2168,
+        "D": 2637,
+        "A": 5195
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.049
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.058
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.046
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.015,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.013,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.011,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.061
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.052
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.05
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.197
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.202
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.207
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.905,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.893,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.874,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.558
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.559
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.531
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.043,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.06,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.088,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.199
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.194
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.187
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.037
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.036
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.036
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.028
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.024
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.02
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.025
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.053
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.07
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.443
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.417
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.44
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.007,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.003,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.002
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.003
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.004
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.03,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.03,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.025,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.982
+          },
+          "D": {
+            "champion": 0.0,
             "relegation": 0.978
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.98
+          }
+        },
+        "139899": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.417
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.423
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.431
+          }
+        }
+      }
+    },
+    {
+      "idEvent": "2492974",
+      "kickoffJst": "2026-12-19T16:00:00+09:00",
+      "home": {
+        "idTeam": "137709",
+        "short": "川崎F"
+      },
+      "away": {
+        "idTeam": "137708",
+        "short": "柏"
+      },
+      "trialCounts": {
+        "H": 4675,
+        "D": 2259,
+        "A": 3066
+      },
+      "conditional": {
+        "137707": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.001
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137716": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.055
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.042
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.048
+          }
+        },
+        "137708": {
+          "H": {
+            "champion": 0.008,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.01,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.021,
+            "relegation": 0.0
+          }
+        },
+        "139886": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.051
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.055
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.053
+          }
+        },
+        "139891": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.201
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.203
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.206
+          }
+        },
+        "137704": {
+          "H": {
+            "champion": 0.892,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.885,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.876,
+            "relegation": 0.0
+          }
+        },
+        "139901": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.542
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.549
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.543
+          }
+        },
+        "139889": {
+          "H": {
+            "champion": 0.069,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.073,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.071,
+            "relegation": 0.0
+          }
+        },
+        "137709": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137719": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.0
+          }
+        },
+        "137714": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.192
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.19
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.192
+          }
+        },
+        "137710": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.035
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.04
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.035
+          }
+        },
+        "139888": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.024
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.022
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.021
+          }
+        },
+        "137705": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.052
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.065
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.055
+          }
+        },
+        "137703": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.435
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.435
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.434
+          }
+        },
+        "137717": {
+          "H": {
+            "champion": 0.004,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.003,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.005,
+            "relegation": 0.0
+          }
+        },
+        "139884": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.004
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.004
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.003
+          }
+        },
+        "137713": {
+          "H": {
+            "champion": 0.026,
+            "relegation": 0.0
+          },
+          "D": {
+            "champion": 0.028,
+            "relegation": 0.0
+          },
+          "A": {
+            "champion": 0.027,
+            "relegation": 0.0
+          }
+        },
+        "139882": {
+          "H": {
+            "champion": 0.0,
+            "relegation": 0.98
+          },
+          "D": {
+            "champion": 0.0,
+            "relegation": 0.978
+          },
+          "A": {
+            "champion": 0.0,
+            "relegation": 0.981
           }
         },
         "139899": {
@@ -3071,11 +3071,11 @@
           },
           "D": {
             "champion": 0.0,
-            "relegation": 0.427
+            "relegation": 0.417
           },
           "A": {
             "champion": 0.0,
-            "relegation": 0.433
+            "relegation": 0.429
           }
         }
       }
