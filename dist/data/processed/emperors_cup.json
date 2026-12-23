@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generatedAtJst": "2026-12-23T20:52:26+09:00",
+    "generatedAtJst": "2026-12-24T04:21:37+09:00",
     "competitionName": "天皇杯 JFA 第106回全日本サッカー選手権大会",
     "year": 2026,
     "sourceUrl": "https://www.jfa.jp/match/emperorscup_2026/match/schedule.json",
     "source": "JFA",
     "matchCount": 87,
     "finishedCount": 84,
-    "clubMatchedCount": 74
+    "clubMatchedCount": 75
   },
   "rounds": [
     "1回戦",
@@ -4157,14 +4157,25 @@
       },
       "score": {
         "home": 0,
-        "away": 0,
+        "away": 2,
         "extra": false
       },
       "finished": true,
-      "status": "試合中",
+      "status": "試合終了",
       "scorers": {
         "home": [],
-        "away": []
+        "away": [
+          {
+            "minute": "54",
+            "name": "レオ・セアラ",
+            "text": "54分 レオ・セアラ"
+          },
+          {
+            "minute": "79",
+            "name": "チャヴリッチ",
+            "text": "79分 チャヴリッチ"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m81.html"
     },
@@ -4189,15 +4200,32 @@
         "league": "j1"
       },
       "score": {
-        "home": 0,
-        "away": 0,
+        "home": 2,
+        "away": 1,
         "extra": false
       },
       "finished": true,
-      "status": "試合中",
+      "status": "試合終了",
       "scorers": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "minute": "52",
+            "name": "窪田 稜",
+            "text": "52分 窪田 稜"
+          },
+          {
+            "minute": "64",
+            "name": "ルキアン",
+            "text": "64分 ルキアン"
+          }
+        ],
+        "away": [
+          {
+            "minute": "48",
+            "name": "天野 純",
+            "text": "48分 天野 純"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m82.html"
     },
@@ -4309,16 +4337,16 @@
       "venue": "フクアリ",
       "venueFull": "フクダ電子アリーナ",
       "home": {
-        "name": "No.81の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "鹿島アントラーズ",
+        "qualification": "J1",
+        "idTeam": "137707",
+        "league": "j1"
       },
       "away": {
-        "name": "No.82の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "横浜ＦＣ",
+        "qualification": "J2",
+        "idTeam": "137720",
+        "league": "j2"
       },
       "score": null,
       "finished": false,
