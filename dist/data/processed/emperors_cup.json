@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generatedAtJst": "2026-12-23T09:51:25+09:00",
+    "generatedAtJst": "2026-12-23T20:52:26+09:00",
     "competitionName": "天皇杯 JFA 第106回全日本サッカー選手権大会",
     "year": 2026,
     "sourceUrl": "https://www.jfa.jp/match/emperorscup_2026/match/schedule.json",
     "source": "JFA",
     "matchCount": 87,
-    "finishedCount": 80,
-    "clubMatchedCount": 73
+    "finishedCount": 84,
+    "clubMatchedCount": 74
   },
   "rounds": [
     "1回戦",
@@ -4155,9 +4155,13 @@
         "idTeam": "137707",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 0,
+        "away": 0,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合中",
       "scorers": {
         "home": [],
         "away": []
@@ -4184,9 +4188,13 @@
         "idTeam": "137719",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 0,
+        "away": 0,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合中",
       "scorers": {
         "home": [],
         "away": []
@@ -4213,12 +4221,43 @@
         "idTeam": "137708",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 1,
+        "away": 4,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "minute": "42",
+            "name": "西村 拓真",
+            "text": "42分 西村 拓真"
+          }
+        ],
+        "away": [
+          {
+            "minute": "8",
+            "name": "小泉 佳穂",
+            "text": "8分 小泉 佳穂"
+          },
+          {
+            "minute": "15",
+            "name": "山内 日向汰",
+            "text": "15分 山内 日向汰"
+          },
+          {
+            "minute": "25",
+            "name": "藤尾 翔太",
+            "text": "25分 藤尾 翔太"
+          },
+          {
+            "minute": "86",
+            "name": "細谷 真大",
+            "text": "86分 細谷 真大"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m83.html"
     },
@@ -4242,12 +4281,22 @@
         "idTeam": "137705",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 0,
+        "away": 1,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
         "home": [],
-        "away": []
+        "away": [
+          {
+            "minute": "9",
+            "name": "イッサム・ジェバリ",
+            "text": "9分 イッサム・ジェバリ"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m84.html"
     },
@@ -4289,16 +4338,16 @@
       "venue": "埼玉",
       "venueFull": "埼玉スタジアム２００２",
       "home": {
-        "name": "No.83の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "柏レイソル",
+        "qualification": "J1",
+        "idTeam": "137708",
+        "league": "j1"
       },
       "away": {
-        "name": "No.84の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "ガンバ大阪",
+        "qualification": "J1",
+        "idTeam": "137705",
+        "league": "j1"
       },
       "score": null,
       "finished": false,
