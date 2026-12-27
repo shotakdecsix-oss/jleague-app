@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAtJst": "2026-12-27T15:24:39+09:00",
+    "generatedAtJst": "2026-12-28T00:39:28+09:00",
     "competitionName": "天皇杯 JFA 第106回全日本サッカー選手権大会",
     "year": 2026,
     "sourceUrl": "https://www.jfa.jp/match/emperorscup_2026/match/schedule.json",
     "source": "JFA",
     "matchCount": 87,
-    "finishedCount": 85,
+    "finishedCount": 86,
     "clubMatchedCount": 76
   },
   "rounds": [
@@ -4348,11 +4348,21 @@
         "idTeam": "137720",
         "league": "j2"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 1,
+        "away": 0,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
+        "home": [
+          {
+            "minute": "57",
+            "name": "元砂 晏翔仁 ウデンバ",
+            "text": "57分 元砂 晏翔仁 ウデンバ"
+          }
+        ],
         "away": []
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m85.html"
@@ -4421,10 +4431,10 @@
       "venue": "MUFG国立",
       "venueFull": "MUFGスタジアム（国立競技場）",
       "home": {
-        "name": "No.85の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "鹿島アントラーズ",
+        "qualification": "J1",
+        "idTeam": "137707",
+        "league": "j1"
       },
       "away": {
         "name": "ガンバ大阪",
