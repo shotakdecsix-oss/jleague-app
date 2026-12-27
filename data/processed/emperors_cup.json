@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generatedAtJst": "2026-12-27T09:00:52+09:00",
+    "generatedAtJst": "2026-12-27T15:24:39+09:00",
     "competitionName": "天皇杯 JFA 第106回全日本サッカー選手権大会",
     "year": 2026,
     "sourceUrl": "https://www.jfa.jp/match/emperorscup_2026/match/schedule.json",
     "source": "JFA",
     "matchCount": 87,
-    "finishedCount": 84,
-    "clubMatchedCount": 75
+    "finishedCount": 85,
+    "clubMatchedCount": 76
   },
   "rounds": [
     "1回戦",
@@ -4377,12 +4377,38 @@
         "idTeam": "137705",
         "league": "j1"
       },
-      "score": null,
-      "finished": false,
-      "status": "",
+      "score": {
+        "home": 1,
+        "away": 3,
+        "extra": false
+      },
+      "finished": true,
+      "status": "試合終了",
       "scorers": {
-        "home": [],
-        "away": []
+        "home": [
+          {
+            "minute": "90+2",
+            "name": "古賀 太陽",
+            "text": "90+2分 古賀 太陽"
+          }
+        ],
+        "away": [
+          {
+            "minute": "29",
+            "name": "デニス・ヒュメット",
+            "text": "29分 デニス・ヒュメット"
+          },
+          {
+            "minute": "42",
+            "name": "イッサム・ジェバリ",
+            "text": "42分 イッサム・ジェバリ"
+          },
+          {
+            "minute": "58",
+            "name": "デニス・ヒュメット",
+            "text": "58分 デニス・ヒュメット"
+          }
+        ]
       },
       "matchPageUrl": "https://www.jfa.jp/match/emperorscup_2026/match_page/m86.html"
     },
@@ -4401,10 +4427,10 @@
         "league": null
       },
       "away": {
-        "name": "No.86の勝者",
-        "qualification": "",
-        "idTeam": null,
-        "league": null
+        "name": "ガンバ大阪",
+        "qualification": "J1",
+        "idTeam": "137705",
+        "league": "j1"
       },
       "score": null,
       "finished": false,
